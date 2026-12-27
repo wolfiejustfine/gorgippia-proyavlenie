@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Искусство наблюдения · Проявление</title>
+<style>
+@FONTS@
+:root{color-scheme:dark;--ivory:#f6e8cb;--ink:#130f0d;--gold:#e5ba7b;--stroke:#665037;--muted:#cbbba3;--serif:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(89%,1640px);background:linear-gradient(164deg,#231810,transparent 720px),var(--ink);color:var(--ivory);font:clamp(15px,1vw,19px)/1.54 "Golos Text Variable",Arial,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{padding:2em 0;border-bottom:1px solid var(--stroke)}
+a{color:inherit;text-underline-offset:.35em;text-decoration-color:#c49c64}
+nav{display:flex;gap:2em;align-items:center}
+.enter{background:var(--ivory);color:#322619;text-decoration:none;padding:.73em 1.15em;border-radius:4px}
+.enter:hover{background:#ffefb9}
+small,.folio{color:var(--gold);letter-spacing:.17em;text-transform:uppercase;font-size:.81em}
+h1,h2,summary{font:500 clamp(41px,5.9vw,100px)/1.02 var(--serif);margin:.18em 0 .4em;letter-spacing:-.03em}
+h2,summary{font-size:clamp(34px,4vw,70px)}
+main{padding-top:4.5vw}
+p{color:var(--muted);max-width:60ch;margin:.7em 0 2em}
+section{padding:4vw 0 3vw;border-top:1px solid var(--stroke);margin-top:3vw}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.7vw 2vw}
+.full{grid-column:span 2}
+figure{margin:0}
+figure a{display:block;cursor:zoom-in;overflow:hidden;background:#0b0806}
+img{display:block;width:100%;height:auto;max-height:88vh;object-fit:contain}
+figure a:hover img{filter:brightness(1.09)}
+figcaption{display:flex;align-items:baseline;gap:1em;padding:.9em 0;color:var(--muted)}
+figcaption span{color:var(--gold);font:600 1.22em var(--serif);font-variant-numeric:tabular-nums}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;grid-column:span 2}
+.phones img{height:min(41vw,75vh)}
+button{cursor:pointer;background:transparent;color:var(--ivory);font:inherit;border:1px solid var(--stroke);border-radius:3px;padding:.56em .9em}
+button:is(:hover,[aria-pressed=true]){background:var(--ivory);color:var(--ink)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#lighting{display:flex;gap:.45em;flex-wrap:wrap;margin:0 0 1.75em}
+details{padding:3vw 0 4vw;border-top:1px solid var(--stroke)}
+summary{cursor:pointer;list-style:none;padding:.35em 0}
+summary:after{float:right;content:'+';color:var(--gold)}
+details[open] summary:after{content:'−'}
+footer{border-top:1px solid var(--stroke);padding:3em 0}
+dialog{background:#100c09;color:var(--ivory);border:none;max-width:100%;max-height:100%;padding:0 1em 1em;width:100%}
+dialog::backdrop{background:#0b0806ed}
+dialog img{height:calc(100dvh - 106px);max-height:none;object-fit:contain}
+dialog .row{justify-content:center;flex-wrap:nowrap;margin-top:8px}
+dialog div label{max-width:55%;font-size:.92em}
+@media(max-width:740px){body{width:92%}header{padding:1em 0}main{padding-top:2em}nav{gap:1em;font-size:.95em}.grid{display:block}.phones{grid-template-columns:1fr 1fr}.phones img{height:83vw}figcaption{font-size:14px;gap:.6em}section,details{padding:2em 0}button{padding:.51em .7em}dialog .row{gap:6px}dialog div label{font-size:12px}summary{font-size:31px}}
+</style></head>
+<body>
+<header><small>Проявление · 50 лет Горгиппии</small><nav><a href="Ведущему.html">Ведущему</a><a href="Проявление.html" class="enter">Войти в кабинет</a></nav></header>
+<main><small>Кабинет археолога</small>
+<h1>Искусство наблюдения</h1>
+<p>Что изменится, если передвинуть свет? Снимки сделаны за рабочим столом в автономной версии. Каждый кадр можно открыть крупнее.</p>
+@COVER@
+<section><small>01 &nbsp; / &nbsp; Свет</small><h2>Поворот плафона</h2>
+<div id="lighting"><button aria-pressed="true" data-frame="lamp-direct">Прямой</button><button aria-pressed="false" data-frame="lamp-side">Боковой</button><button aria-pressed="false" data-frame="lamp-off">Только окно</button></div>
+<div id="profile">@LIGHT@</div></section>
+<section><small>02 &nbsp; / &nbsp; Оптика</small><h2>Две стороны листа</h2>
+<div class="grid">@OPTICS@</div></section>
+<section><small>03 &nbsp; / &nbsp; Полевые материалы</small><h2>На одном столе</h2>
+<div class="grid">@DESK@</div></section>
+<details id="case"><summary>Открыть ход расследования и разгадку</summary>
+<p>Далее видны записи и готовая этикетка. В некоторых кадрах посетитель проверяет ошибочную версию.</p>
+<div class="grid">@CASE@<div class="phones">@PHONES@</div></div></details>
+</main><footer><small>Горгиппия · Анапа</small><a class="enter" href="Проявление.html">Открыть «Тайну золотого листа»</a></footer>
+<dialog aria-label="Просмотр кадра"><img alt=""><div class="row"><button id="prev" aria-label="Предыдущий кадр">←</button><label></label><button id="next" aria-label="Следующий кадр">→</button><button id="close" aria-label="Закрыть">×</button></div></dialog>
+<script>
+const light=document.querySelector('#profile figure'),controls=document.querySelectorAll('#lighting button')
+for(const b of controls)b.onclick=()=>{
+  for(const a of controls)a.setAttribute('aria-pressed',String(a===b))
+  const src='views/'+b.dataset.frame+'.jpg'
+  light.querySelector('a').href=light.querySelector('img').src=src
+  light.querySelector('img').alt=b.textContent
+  light.querySelector('figcaption').lastChild.textContent='Лампа в кабинете · '+b.textContent
+}
+const dialog=document.querySelector('dialog'),frames=[...document.querySelectorAll('figure a')]
+let index=0,visible=[]
+function show(step){
+  index=(index+step+visible.length)%visible.length
+  const image=visible[index].querySelector('img')
+  dialog.querySelector('img').src=image.src
+  dialog.querySelector('img').alt=dialog.querySelector('label').textContent=image.alt
+}
+for(const a of frames)a.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return
+  e.preventDefault()
+  visible=frames.filter(x=>!x.closest('details:not([open])'))
+  index=visible.indexOf(a);show(0);dialog.showModal()
+}
+dialog.querySelector('#close').onclick=()=>dialog.close()
+dialog.querySelector('#prev').onclick=()=>show(-1)
+dialog.querySelector('#next').onclick=()=>show(1)
+dialog.onkeydown=e=>{if(e.key==='ArrowRight')show(1);if(e.key==='ArrowLeft')show(-1)}
+</script></body></html>

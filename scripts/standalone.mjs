@@ -1,0 +1,13 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises'
+const read=path=>readFile(path,'utf8')
+let html=await read('dist/index.html')
+const src=html.match(/<script [^>]*src="(.+?)"[^>]*><\/script>/)
+const css=html.match(/<link [^>]*href="(.+?\.css)"[^>]*>/)
+if(!src||!css) throw Error('Expected single JS and CSS bundle')
+const jsText=await read('dist/'+src[1]),styles=await read('dist/'+css[1])
+const licenses=await Promise.all(['three/LICENSE','@fontsource-variable/golos-text/LICENSE','@fontsource/cormorant-garamond/LICENSE'].map(n=>read('node_modules/'+n)))
+html=html.replace(src[0],'').replace(css[0],()=>'<style>'+styles+'</style>')
+ .replace('</body>',()=>'<script type="module">'+jsText.replaceAll(/<\/script/gi,'<\\/script')+'</script><template id="licenses">'+licenses.join('\n').replaceAll('<','&lt;')+'</template></body>')
+await mkdir('output/director',{recursive:true})
+await writeFile('output/director/Проявление.html',html)
+console.log('Offline HTML ready',Math.round(html.length / 1024)+' KiB')

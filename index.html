@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#110d09">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23221710'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23debb86'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23f7dfb0'%3E50%3C/text%3E%3C/svg%3E">
+  <title>Проявление · 50 лет Горгиппии</title>
+</head>
+<body>
+  <main id="stage" data-scene="home">
+    <div id="fallback" aria-hidden="true"></div>
+    <canvas id="world" aria-hidden="true"></canvas>
+    <div id="atmos"></div>
+    <div id="objects"></div>
+    <div id="curtain"></div>
+    <section id="research" hidden aria-label="Архив Горгиппии"></section>
+    <section id="mystery" hidden aria-label="Тайна золотого листа"></section>
+    <section id="jubilee" hidden aria-label="Юбилейный альбом" tabindex="-1"></section>
+    <header>
+      <button class="brand" id="home" aria-label="Горгиппия. Анапский археологический музей. К началу" title="К началу">
+        <svg viewBox="0 0 46 43" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M2 13 23 3l21 10H2Zm2 4h38M4 35h38M1 39h44M8 20v12m3-12v12m7-12v12m3-12v12m5-12v12m3-12v12m7-12v12m3-12v12"/><path d="M20 9h6"/></svg>
+        <span>ГОРГИППИЯ<small class="city">АНАПА</small><small class="institution">Анапский археологический музей</small></span>
+      </button>
+      <nav aria-label="Параметры показа">
+        <button id="sound" class="icon" aria-label="Выключить звук" title="Выключить звук"><span class="meter"><i></i><i></i><i></i><i></i><i></i></span></button>
+        <button id="full" class="icon" aria-label="Во весь экран" title="Во весь экран"></button>
+        <button id="menu" class="icon" aria-label="Оглавление и сведения" title="Оглавление и сведения"></button>
+      </nav>
+    </header>
+    <section id="cover">
+      <div class="eyebrow"><i></i>1977<span></span>2027</div>
+      <h1>Проявление</h1>
+      <div class="anniversary">50 лет Горгиппии</div>
+      <div class="start">
+        <button id="streetStart" disabled>Улица под ногами</button>
+        <button id="neoklStart" disabled hidden><b>II</b> Два Неокла</button>
+        <button id="stoneStart" disabled hidden><b>III</b> Последний камень</button>
+        <button id="goldStart" aria-label="IV · Тайна золотого листа" disabled hidden><b>IV</b> <span>Тайна <span class="gLong">золотого </span>листа</span></button>
+        <button id="start" disabled><svg viewBox="0 0 32 32" width="32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 9h24v16H4zm0 0 12 9L28 9M4 25l9-9m15 9-9-9"/></svg><span>Письмо к юбилею</span></button>
+        <button id="seamStart" aria-label="V · Почти невидимый шов" disabled hidden><b>V</b> <span><span class="vWide">Почти невидимый шов</span><span class="vShort">Невидимый шов</span></span></button>
+        <button id="auto" disabled><svg viewBox="0 0 28 28" width="28" fill="none" stroke="currentColor" stroke-width="1.15"><circle cx="14" cy="14" r="12"/><path d="M11 9.5V19l8-5z" fill="currentColor" stroke="none"/></svg>Автопоказ <span>1:30</span></button>
+      </div>
+      <button id="jubileeStart" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 4 5 4 2 4v15c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2v15"/></svg><span><span class="jLong">Юбилейный </span>альбом</span></button>
+      <div id="preparing" role="status">Подготовка кабинета…</div>
+      <button id="explore" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M6 10a4 4 0 0 1 4-4"/></svg>Осмотреть кабинет</button>
+    </section>
+    <div id="hoverTitle" hidden></div>
+    <section id="inspection" hidden aria-label="Осмотр кабинета">
+      <div id="itemName" aria-live="polite"></div>
+      <div id="inspectTools">
+        <button id="plus" aria-label="Приблизить" title="Приблизить (+)">+</button>
+        <button id="minus" aria-label="Отдалить" title="Отдалить (−)">−</button>
+        <button id="flipItem" title="Перевернуть" aria-label="Перевернуть"><svg viewBox="0 0 24 24"><path d="M9 8 4 12l5 4M15 8l5 4-5 4M12 3v18"/></svg></button>
+        <button id="resetView" aria-label="Сбросить ракурс" title="Сбросить ракурс (R)"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+      </div>
+      <div id="inspectFoot">
+        <p id="instructions"></p>
+        <div id="inspectActions">
+          <div id="picks"><button id="take-key">Ключ</button><button id="take-loupe">Лупа</button><button id="take-letter">Конверт</button></div>
+          <button id="use"></button>
+          <button id="leave"></button>
+        </div>
+      </div>
+    </section>
+    <footer id="coverFoot"><button id="investigate" disabled>Пять историй</button><button id="caseStart" disabled>Архивная версия</button><button id="about">О проекте</button></footer>
+    <div id="content" hidden>
+      <div id="sceneTitle"><span id="counter"></span><span id="title"></span></div>
+      <div id="staged">Репетиция финала</div>
+      <div id="controls">
+        <div id="sub" aria-live="polite"></div>
+        <button id="act"></button>
+      </div>
+      <div id="player">
+        <button class="icon" id="pause" aria-label="Пауза"></button>
+        <button class="icon" id="prev" title="Назад" aria-label="Назад"></button>
+        <div id="track"><div id="fill"></div></div>
+        <button class="icon" id="next" title="Далее" aria-label="Далее"></button>
+        <button id="mode" title="Сменить режим"></button>
+        <button id="cc" class="icon" aria-label="Субтитры" aria-pressed="true" title="Субтитры">CC</button>
+      </div>
+      <div id="paused" hidden>Пауза</div>
+    </div>
+    <div id="flash"></div>
+  </main>
+  <dialog id="panel" aria-labelledby="dialogTitle">
+    <button id="close" class="icon" aria-label="Закрыть" autofocus></button>
+    <article id="details"></article>
+  </dialog>
+  <noscript>Для показа истории включите JavaScript в браузере.</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body></html>

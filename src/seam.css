@@ -1,0 +1,236 @@
+/* Five spines on the walnut desk. */
+#cover .start #seamStart{display:flex;width:100%;border:1px solid #e8c792a6;border-radius:4px;color:#ffefcf;background:#1a1109b5;justify-content:center;box-shadow:0 4px 18px #12090048;white-space:nowrap;gap:.7em}
+#cover .start #seamStart:hover{background:#302216db}
+#seamStart b{color:#f4c989}
+#seamStart .vShort{display:none}
+@media (orientation:landscape){
+  #cover:has(#seamStart:not([hidden])){--launch-w:min(15.15vw,312px)}
+  #cover:has(#seamStart:not([hidden])) .start{grid-template-columns:repeat(4,var(--launch-w)) calc(1.165 * var(--launch-w));column-gap:1.28vw}
+  #cover:has(#seamStart:not([hidden])) .start :is(#goldStart,#streetStart,#neoklStart,#stoneStart,#seamStart){width:100%;font-size:clamp(10px,.97vw,20px);min-width:0;gap:.66em;padding:0 .4em}
+  #cover:has(#seamStart:not([hidden])) #explore{left:calc(var(--launch-w) + 1.28vw)}
+}
+@media (orientation:landscape) and (max-width:1120px){
+  #cover:has(#seamStart:not([hidden])) .start :is(#goldStart,#streetStart,#neoklStart,#stoneStart,#seamStart){font-size:clamp(9px,1.14vw,12px);gap:.45em}
+  #cover:has(#seamStart:not([hidden])) #explore{left:max(19vw,163px)}
+  #cover:has(#seamStart:not([hidden])) #goldStart .gLong,#seamStart .vWide{display:none}
+  #seamStart .vShort{display:inline}
+  #cover:has(#seamStart:not([hidden])) .start button b{padding-right:.4em}
+}
+@media (orientation:landscape) and (max-width:780px){
+  #cover:has(#seamStart:not([hidden])){left:4vw;--launch-w:16.5vw}
+  #cover:has(#seamStart:not([hidden])) .start{column-gap:1vw}
+  #cover:has(#seamStart:not([hidden])) .start :is(#goldStart,#streetStart,#neoklStart,#stoneStart,#seamStart){font-size:clamp(9px,1.42vw,10px);min-height:36px;white-space:normal;line-height:1.04}
+  #cover:has(#seamStart:not([hidden])) #explore{left:31vw}
+  #cover:has(#seamStart:not([hidden])) .start button b{font-size:1.2em}
+  #cover:has(#seamStart:not([hidden])) .start button span{white-space:normal}
+}
+@media (orientation:portrait){
+  #cover:has(#seamStart:not([hidden])) #seamStart{grid-column:span 2;font-size:clamp(12px,3.35vw,15px)}
+  #cover:has(#seamStart:not([hidden])) #auto{grid-row:4}
+}
+@media (orientation:portrait) and (max-height:700px){
+  #cover:has(#seamStart:not([hidden])) .start{margin-top:2vh;row-gap:4px}
+  #cover:has(#seamStart:not([hidden])) .start button{min-height:39px}
+}
+#mystery.vCase .mNav .chapterNav{gap:.15em}
+#mystery.vCase .mNav button{white-space:nowrap}
+#stage[data-seam=desk] .dRack button{font-family:var(--font);font-variant-numeric:tabular-nums}
+:is(.vCase,.dItem:has(.vPrint,.vOrigin,.vLab,.vDraft,.vClip,.vTrace)) .dGrip{white-space:nowrap}
+.vCase .dText{max-width:25vw;min-width:0}
+#mystery.vCase .dFoot .mTools button{white-space:nowrap}
+.dItem:has(.vOrigin) .dGrip{top:-29px}
+.vCase .dItem[data-item="0"] .dBody:after{display:block}
+.vCase .joined .dItem[data-item="5"] .dGrip{left:51%}
+.dItem:has(.vLab) .dGrip{left:auto;right:4%}
+.vCase img,.vCase svg{pointer-events:none;user-select:none}
+/* Lens copies live in their own shadow tree, outside .vCase. */
+:is(.vCase,.vPrint,.vOrigin) img{display:block;width:100%;max-width:none}
+.dBody :is(.vPrint,.vOrigin,.vLab,.vDraft,.vClip){font-size:17px}
+.sTrace.vTrace{height:422px}
+.dItem .vPrint{width:320px;height:422px;overflow:hidden;padding:15px 19px 8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.vPrint>.sRuling{width:100%}
+.vPrint>small{font-size:12px;letter-spacing:.015em}
+.vImage{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:3/4;background:#132c2c;color:#743e23}
+.vPrint>.vImage1{width:100%;box-shadow:0 1px 0 #fff8,0 0 0 1px #70472955}
+.vImage2{background:var(--fiber),#503c29}
+.vPrint>.vImage2{width:88%;box-shadow:0 0 0 6px #735131}
+.vImage0{color:#815030;background:var(--fiber),linear-gradient(145deg,#fff1ce,#d8b27f)}
+#mystery .vImage0 svg{width:95%;height:auto;transform:rotate(-30deg)}
+.vParts{position:absolute;inset:0}
+.vStrip{position:absolute;overflow:hidden;background:#162d2c;border:1px solid #efdbb2b5;box-shadow:1px 3px 4px #130a0587}
+.vStrip img{height:auto;position:absolute;left:0;top:0}
+.vParts .strip0{top:3%;left:28%;width:45%;height:34%;rotate:-5deg}
+.vParts .strip0 img{width:222.222%;left:-61.11%;top:-2%}
+.vParts .strip1{top:40%;left:5%;width:90%;height:29%;rotate:3deg}
+.vParts .strip1 img{width:111.111%;left:-5.556%;top:-150%}
+.vParts .strip2{top:73%;left:12%;width:76%;height:23%;rotate:-2deg}
+.vParts .strip2 img{width:131.579%;left:-15.79%;top:-330.435%}
+.vCover{position:absolute;height:246px;left:0;right:0;top:150px;transform:translateY(calc(var(--lift) * 229px));background:var(--fiber),linear-gradient(103deg,#ba8756,#edc587 40%,#c0975f);box-shadow:0 -1px #ffe0ad,0 -5px 16px #21120880;display:flex;align-items:center;flex-direction:column;gap:14px;padding-top:50px;color:#803f28}
+.vCover:before{content:'';position:absolute;inset:0;clip-path:polygon(0 42%,48% 72%,100% 42%,100% 100%,0 100%);background:var(--fiber),linear-gradient(107deg,#be925e,#e9bf88 42%,#c49865);box-shadow:inset 1px 1px #ffd89f}
+.vCover>*{position:relative}
+.vCover strong{font:600 16px var(--font);text-transform:uppercase;letter-spacing:.27em;outline:1px solid #904b2c;padding:5px 14px;rotate:-6deg}
+.vCover em{font-size:32px;margin:0;color:#522e21}
+.vCover small{font-size:14px}
+#mystery .vPull{position:absolute;top:0;left:0;width:100%;height:43px;min-height:0;border:0;border-radius:0;background:#492d1512;cursor:grab;touch-action:none;padding:0}
+.vPull span{font:500 14px var(--font);color:#553520;letter-spacing:.04em}
+.vPull i{width:72px;height:8px;border-block:1px solid #603b23}
+#mystery .vPull:hover{background:#ffdf9a61}
+.vVerso,.vOrigin,.vLab,.vClip,.vDraft{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;line-height:1.39}
+.vVerso{height:100%;padding:5px 5px 17px}
+.vVerso .sRuling,.vOrigin .sRuling,.vLab .sRuling,.vClip .sRuling,.vDraft .sRuling{width:100%}
+.dBody :is(.vPrint,.vOrigin,.vLab,.vClip) h3{margin:0;font-size:34px;color:#35473c}
+.vOrigin.sPaper{height:359px;padding:17px 24px 12px}
+.vOrigin img{height:173px;object-fit:cover;object-position:50% 40%;box-shadow:0 0 0 1px #94745285}
+#mystery .vInk{min-height:30px;font-size:15px;padding:2px 6px;border:0;color:#823d22;background:none;align-self:flex-end}
+#mystery .vInk:hover{box-shadow:inset 0 -2px #823d22}
+.vLab.sPaper{height:412px;padding:21px 26px;background:var(--fiber),linear-gradient(111deg,#c1c6a2,#e3e1be,#aeaf93);border-right:12px solid #734630}
+.vLab svg{width:207px;color:#583420;align-self:center}
+.vClip.sPaper{height:419px;padding:19px 25px 24px;background:var(--fiber),linear-gradient(107deg,#d9bc8d,#f9e9c6,#e2dbb9)}
+.vClip b{font-size:14px;line-height:1.3;letter-spacing:.088em;color:#884427;text-transform:uppercase;border-bottom:1px solid #60391c6e;padding-bottom:10px}
+.vClip em,.vOrigin em{margin:0}
+.vDraft.sPaper{background:var(--fiber),repeating-linear-gradient(transparent 0 30px,#9772444b 30px 31px),linear-gradient(101deg,#f8ebc9,#e4cb98);height:195px;padding:23px 24px 29px}
+.vDraft.sPaper em{font-size:28px;line-height:1;margin:0}
+.vDraft.sPaper>div:last-child{font-size:17px}
+/* Optical comparison. Movable windows are straight-edged photographic masks.
+   No supposed ancient fracture is painted on the drawing. */
+.vLit,.vVisit,.vLast{position:relative;margin:auto;display:flex;align-items:center;justify-content:center;gap:5vw;width:min(87vw,147vh,1490px);font-size:clamp(14px,min(1.34vw,2.1vh),24px)}
+.vLampBoard{width:min(48vw,66vh);flex:none;display:grid;place-items:center;background:radial-gradient(ellipse,#fcfae3 60%,#ffe8b5);border:solid #543821 .82em;border-radius:.34em;box-shadow:inset 0 0 28px #7641139c,0 0 0 2px #b58c53,0 6px #312114,0 16px 31px #0f0705a6;aspect-ratio:.96;overflow:hidden;position:relative}
+.vLampBoard:after{content:'';position:absolute;inset:2.5%;pointer-events:none;outline:1px dashed #956b316b}
+.vModel{position:relative;width:67%;aspect-ratio:3/4;background:#dfc899}
+.vModel>img{opacity:.52}
+/* The 282 × 376 print starts at (19,15) on the same 320 × 422 sheet as the tracing paper. */
+.vGraphite{position:absolute;width:113.4752%;height:112.234%;top:-3.9894%;left:-6.7376%;pointer-events:none;filter:drop-shadow(0 0 1px #fff3bc)}
+.vMount{position:absolute;inset:0;touch-action:none;transform:translate(var(--dx),var(--dy)) rotate(var(--turn));opacity:.82;background:#d3d5c74a;outline:1px solid #845a31c9;cursor:grab;box-shadow:2px 5px 12px #150a074d}
+.vMount:focus{outline:1px solid #845a31c9}
+.vMount:focus-visible{outline:2px solid #805632;outline-offset:3px}
+.vMount:active{cursor:grabbing}
+.vMount .vStrip{rotate:0deg;box-shadow:0 0 0 1px #f4e3b2;pointer-events:none;border:0}
+.vMount .strip0{left:27.5%;top:.68%}
+.vMount .strip1{top:43.5%}
+.vMount .strip2{top:76%}
+.vLitText,.vLastText{display:flex;flex-direction:column;gap:1.2em;align-items:flex-start}
+.vLitText small,.vLastText small{color:#e2c89d;font-size:.81em;line-height:1.4}
+.vAdjust{display:flex;gap:.65em;flex-wrap:wrap}
+.vLitText label{display:flex;flex-direction:column;gap:.42em;color:#f5d399;font-size:.86em;width:min(95%,22em)}
+.vLitText input{accent-color:#e7bc77;width:100%;height:32px}
+#mystery .vLitText .vAdjust button{font-size:.86em}
+/* Album */
+.vCase .vSpread{font-size:clamp(13px,min(1.36vw,2.1vh),23px);width:min(91vw,149vh,1550px)}
+.vSpread .sBook section{padding:1.38em 1.75em;gap:.72em}
+.vSpread .sBook h3{letter-spacing:-.02em}
+.vPieces,.vSlots,.vClaims{display:grid;gap:.5em}
+.vPieces{grid-template-columns:repeat(3,1fr)}
+.vPieces.vPeople{grid-template-columns:repeat(2,1fr);gap:.62em}
+#mystery .vSpread .vPieces .sToken{position:relative;display:flex;flex-direction:column;gap:.44em;align-items:center;padding:.5em .44em;white-space:normal;min-width:0;font-size:.87em;text-align:center;line-height:1.17}
+#mystery .vSpread .vPieces .sToken:not(.sCarry):hover{background:#fff0c7;color:#412b1d}
+#mystery .vSpread .vPeople .sToken{min-height:3.3em;padding:.6em}
+.vPieces .vImage{width:68%;min-height:0}
+.vPieces .sToken span{display:grid;place-items:center;min-height:2.4em;font-size:.94em}
+.vPeople .sToken span{min-height:0}
+.vSubtitle{color:var(--rust);font-size:.75em;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.vClaims{gap:.22em}
+#mystery .vClaims button,#mystery .vToggle button{background:#8c522416;color:#4f351e;border:1px solid #a87b4570;min-height:2.56em;font-size:.85em;padding:.4em .8em;justify-content:flex-start;text-align:left}
+#mystery .vClaims button:before{content:'';display:block;width:.68em;height:.68em;border:1px solid #ad794a;border-radius:50%;margin-right:.45em;flex:none}
+#mystery .vClaims button[aria-pressed=true]:before{background:#fada96}
+#mystery .vSpread :is(.vToggle,.vClaims) button:is([aria-pressed=true],:hover){background:#2b4e42;color:#ffebc5}
+#mystery .vSpread .sSlot{grid-template-columns:.86fr 1.14fr;gap:.46em;min-height:4.2em;font-size:.93em}
+#mystery .vSpread .sSlot b{display:flex;align-items:center;gap:.6em;justify-content:center;line-height:1.07;font-size:1.17em}
+.vSlots .vImage{width:2.27em;flex:none}
+.vToggle,.vFormat,.vLegend{display:flex;gap:.5em;align-items:center;justify-content:space-between}
+.vFormat>span,.vByline{font-size:.82em;color:#754523}
+.vProof{width:76%;aspect-ratio:420/195;position:relative;margin:.88em auto .4em;rotate:-3deg;pointer-events:none}
+.vProof>span{position:absolute;top:-1.6em;font-size:.71em;color:#755338}
+.vProof canvas{position:absolute;inset:0;width:100%;height:100%}
+.vProof .vDraft{height:100%;padding:5.48% 5.7% 7%;container-type:inline-size}
+.vProof .vDraft .sRuling{font-size:3.22cqw;padding-bottom:2.68cqw}
+.vProof .vDraft em{font-size:7.52cqw}
+.vProof .vDraft>div:last-child{font-size:4.57cqw}
+.vSpread .sResponse:empty{min-height:2em}
+.vDoubt{margin:1em auto 0;display:flex;gap:.8em;justify-content:center}
+.vDoubt .vImage{width:5.5em;border:.24em solid #ecd7ab}
+.vPortfolio{display:flex;gap:.8em;align-items:center;justify-content:center}
+.vPortfolio .vImage{width:44%;box-shadow:0 0 0 .28em #fff0d4,0 .18em .55em #49271388;rotate:-2deg}
+.vPortfolio .vImage1{rotate:2deg}
+.vPortfolio.vClosed .vImage{width:min(60%,12.5em);rotate:0deg;box-shadow:0 0 0 .44em #ffefce,.34em .56em .7em #643a2066}
+.vLegend{color:#704726;font-size:.87em}
+#mystery .vLegend button.sFlip{padding:0}
+.vStory{font-size:.96em;line-height:1.44;text-wrap:pretty}
+.vStory b{display:block;color:var(--rust);font-size:.88em;letter-spacing:.06em;margin-bottom:.3em}
+.vStory svg{width:32%;float:right;margin:.6em 0 .3em .65em;color:#623b1f}
+#mystery .vSpread .vFlag{align-self:flex-end;color:#ffe9bb;background:linear-gradient(100deg,#72331e,#984c31);padding:.65em 1.3em;border:0;box-shadow:0 3px 5px #32170e54;font-size:.91em}
+.vVisit,.vLast{flex-direction:column;text-align:center;gap:1.5em;max-width:48em}
+.vVisit figure{width:min(67vh,87vw,31em);rotate:-1.5deg;padding:1.3em;margin:0}
+.vVisit figcaption{font-size:.82em;padding-top:.87em}
+.vHands{position:relative;overflow:hidden;aspect-ratio:1.66;margin-top:.7em}
+.vHands img{width:122%;margin-left:-11%;margin-top:-62%}
+.vPacket{width:min(85vw,31em);aspect-ratio:1.88;box-shadow:0 .9em 1.2em #120a077a;rotate:-3deg;display:grid;place-content:center;gap:.44em}
+.vPacket:before{content:'';position:absolute;inset:.55em;border:1px solid #78532d80}
+.vPacket h3{font-size:2.53em;margin:0}
+.vPacket>span{font-size:.88em}
+.vStamp{position:absolute;top:9%;right:5%;padding:.9em .5em;border:3px double #85492eaa;border-radius:50%;rotate:18deg;font:bold .56em var(--font);color:#893a24}
+.vStamp b{display:block;font:600 2.4em/.95 var(--serif)}
+.vLastText{text-align:center;align-items:center;gap:.77em}
+#mystery .vLast h2{font-size:2.43em}
+#panel summary{cursor:pointer;color:var(--gold);line-height:1.45;padding:.45em 0}
+#stage:not(.reduced) .vCover:not(.vHeld){transition:transform .32s ease}
+@media (max-width:1190px){
+  #mystery:is(.gCase,.vCase) .mNav .chapterNav span{display:none}
+  #mystery:is(.gCase,.vCase) .mNav .chapterNav{min-width:2em}
+  .vSpread .sBook section{padding:1.13em 1.38em}
+  .vCase .dFoot{padding-inline:1vw;gap:.75em}
+  #mystery.vCase .dFoot button{padding-inline:.52em}
+  .vCase .dText{max-width:20vw}
+}
+@media (orientation:portrait){
+  #mystery:is(.vCase,.gCase) .mNav{gap:3.7vw}
+  .vCase .dText{width:100%;max-width:100%}
+  .vCase .dFoot{padding-inline:1.5vw;gap:.4em}
+  .vCase .mTools{gap:.25em}
+  #mystery.vCase .dFoot button{font-size:clamp(10.5px,2.94vw,13px);padding-inline:.46em}
+  .vCase .vSpread{width:min(92vw,568px);font-size:clamp(12px,3.34vw,19px)}
+  .vSpread .sBook section{padding:.96em 1.18em;gap:.59em}
+  .vPieces .vImage{width:55%}
+  .vSpread .vPieces .sToken span{min-height:1.4em}
+  #mystery .vSpread .sSlot{min-height:3.48em}
+  .vSpread .sResponse:empty{min-height:1em;padding:0}
+  .vProof{width:62%}
+  .vResult .sBook section{padding-block:.85em;gap:.45em}
+  .vResult .vPortfolio .vImage{width:36%}
+  .vResult .vPortfolio.vClosed .vImage{width:38%}
+  .vResult .vStory{line-height:1.35}
+  .vResult .sResponse{padding:.45em 0;min-height:0}
+  .vResult .vStory b{margin-bottom:.14em}
+  .vResult .sControls .mLink{padding-inline:.1em}
+  .vCase .vSpread .sControls{gap:.7em}
+  .vLit{flex-direction:column;gap:1.15em}
+  .vLampBoard{width:min(87vw,42vh)}
+  .vLitText{align-items:center;gap:.74em;text-align:center}
+  #mystery .vLit h2{font-size:2.4em}
+  .vLitText label{gap:.07em}
+  #mystery .vLit .vAdjust button{font-size:.89em;padding:.42em .72em;min-height:36px}
+  .vLast,.vVisit{gap:1.15em}
+}
+@media (orientation:landscape) and (max-height:590px){
+  .vCase .vSpread{font-size:clamp(11.5px,1.48vw,15px);width:93vw}
+  .vSpread .sBook section{padding:.72em 1.1em;gap:.54em}
+  .vPieces .vImage{width:min(60%,15vh)}
+  .vCase .dText{max-width:22vw}
+  .vCase .dFoot{gap:.5em}
+  #mystery.vCase .dFoot button{font-size:11.5px;padding-inline:.39em}
+  #mystery.vCase .mNav{font-size:12px;gap:2vw}
+  .vLit{width:94vw;font-size:12px}
+  #mystery .vLit h2{font-size:2em}
+  .vLitText{gap:.4em}
+  #mystery .vLit .vAdjust button{min-height:32px}
+}
+@media (orientation:landscape) and (max-width:700px){
+  #mystery:is(.gCase,.vCase) .mNav{left:10%;right:28%;font-size:11px;gap:2.4vw}
+  #mystery:is(.gCase,.vCase) .mNav button svg{display:none}
+  #mystery.vCase .dFoot button{font-size:10px}
+}
+@media (max-width:370px){
+  #mystery:is(.gCase,.vCase) .mNav{gap:2.4vw}
+  #mystery.vCase .mNav button svg{display:none}
+  #mystery.vCase .dFoot button{font-size:10px;padding-inline:.32em}
+  .vCase .dFoot,.vCase .mTools{gap:.28em}
+}

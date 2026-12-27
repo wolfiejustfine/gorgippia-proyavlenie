@@ -1,0 +1,14 @@
+# Preserve byte-exact snapshots, including the hashes in the assembly reports.
+* -text
+*.mp3 binary
+*.mp4 binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.pdf binary
+*.docx binary
+*.zip binary
+*.7z binary
+output/**/*.html -diff
+

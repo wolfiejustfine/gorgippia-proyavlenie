@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.qa/
+.private/
+*.log
+tmp/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# Original high-poly GLB files and the historical editions are in GitHub Releases.
+/docs/proyavlenie/tripo/raw/
+/output/*
+!/output/director/
+!/output/doc/
+!/output/pdf/
+!/output/play/
+/output/director/*.mp4
+
