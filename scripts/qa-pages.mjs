@@ -23,7 +23,11 @@ try {
     page.setDefaultTimeout(75000)
     page.on('pageerror',e=>errors.push(e.message))
     page.on('console',m=>{if(m.type()==='error'||/2D mode|Пропущена запись|Без аудио/.test(m.text())) errors.push(m.text().slice(0,200))})
-    page.on('response',r=>{if(r.status()>=400)errors.push([r.status(),r.url().slice(0,140)])})
+    page.on('response',r=>{
+      if(r.status()>=400)errors.push([r.status(),r.url().slice(0,140)])
+      if (r.request().resourceType()==='image' && !r.url().startsWith('data:') &&
+          r.headers()['content-type']?.startsWith('text/html'))errors.push(['HTML instead of image',r.url()])
+    })
     await page.addInitScript(()=>{
       window.cues = []
       const start = AudioBufferSourceNode.prototype.start

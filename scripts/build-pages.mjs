@@ -8,7 +8,9 @@ const home = 'https://wolfiejustfine.github.io/gorgippia-proyavlenie/'
 const release = 'https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/download/director-2026-12-27/'
 const text = path => readFile(path, 'utf8')
 await build({
-  base: './',
+  // The magnifier copies stylesheet rules into a shadow root. Its URLs resolve
+  // against the page, so keep the full Pages subpath for every stylesheet asset.
+  base: new URL(home).pathname,
   mode: 'pages',
   build: {
     outDir: out,
