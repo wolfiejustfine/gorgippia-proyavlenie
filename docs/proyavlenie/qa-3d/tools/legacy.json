@@ -1,0 +1,22 @@
+{
+  "browser": "159.0.8154.113",
+  "bytes": 13890222,
+  "sha256": "1d85b6a33e433443a5a12bd71cf53c98a08e325ec3328fb822d864b787998207",
+  "errors": [],
+  "records": [],
+  "screens": [
+    "laptop",
+    "compact"
+  ],
+  "checks": [
+    "v1 migration",
+    "fit 1366x768",
+    "keyboard loupe",
+    "keyboard light",
+    "keyboard graphite",
+    "keyboard eraser",
+    "fit 1366 controls",
+    "session only / four logical processors (emulated)"
+  ],
+  "ok": true
+}

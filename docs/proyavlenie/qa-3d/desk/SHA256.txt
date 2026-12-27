@@ -1,0 +1,4 @@
+ea22ec7c1442b1674ea22a851e40e3d982123fdc8d292268531396970be410b3  output/desk/Проявление.html
+cf2f48cbf33f35c2f9c4ef07f49b61f2c3bd827ffc93beae206f0a84478083a9  output/desk/Галерея.html
+3fdb29961b18178996cd986640b2da65d76cd584c16c26f238f6404eab9a9282  output/Проявление-Стол.zip
+c805045c6298009ee65fcf521ba8ec523268b8ed155bca8e26d9aaafdcfa8dd2  output/Стол-исходники.zip

@@ -1,0 +1,56 @@
+[
+  {
+    "version": "previous",
+    "width": 1366,
+    "height": 768,
+    "pairedMotion": 77.73815806011618,
+    "pairedStill": 71.9143119050694,
+    "independentMotion": 79.27204634076891,
+    "independentStill": 71.7621843198618,
+    "loadingSeconds": 4.056450000000186,
+    "buffers": [
+      "1366x768"
+    ]
+  },
+  {
+    "version": "current",
+    "width": 1366,
+    "height": 768,
+    "pairedMotion": 73.17669620872152,
+    "pairedStill": 71.09198459491387,
+    "independentMotion": 79.11206673605872,
+    "independentStill": 59.6832323456988,
+    "loadingSeconds": 3.286000000000466,
+    "buffers": [
+      "1366x768"
+    ]
+  },
+  {
+    "version": "previous",
+    "width": 1920,
+    "height": 1080,
+    "pairedMotion": 39.9224407448952,
+    "pairedStill": 38.410112946605224,
+    "independentMotion": 49.26019513346225,
+    "independentStill": 45.07496028985763,
+    "loadingSeconds": 2.9445500000002793,
+    "buffers": [
+      "1066x600",
+      "1392x783",
+      "1920x1080"
+    ]
+  },
+  {
+    "version": "current",
+    "width": 1920,
+    "height": 1080,
+    "pairedMotion": 40.647292730398476,
+    "pairedStill": 38.931967413201676,
+    "independentMotion": 46.86727616040698,
+    "independentStill": 43.735249601245826,
+    "loadingSeconds": 3.1943999999999066,
+    "buffers": [
+      "1920x1080"
+    ]
+  }
+]

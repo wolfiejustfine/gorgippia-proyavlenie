@@ -1,0 +1,355 @@
+[
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "previous",
+    "still": {
+      "frames": 112,
+      "seconds": 1.5428000000002795,
+      "fps": 71.94710915217779,
+      "buffers": {
+        "1366x768": 112
+      }
+    },
+    "motion": {
+      "frames": 98,
+      "seconds": 1.3423000000002794,
+      "fps": 72.26402443565507,
+      "buffers": {
+        "1366x768": 98
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "current",
+    "still": {
+      "frames": 113,
+      "seconds": 1.558,
+      "fps": 71.88703465982027,
+      "buffers": {
+        "1366x768": 113
+      }
+    },
+    "motion": {
+      "frames": 100,
+      "seconds": 1.3278999999999068,
+      "fps": 74.55380676256266,
+      "buffers": {
+        "1366x768": 100
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "current",
+    "still": {
+      "frames": 111,
+      "seconds": 1.5361999999997207,
+      "fps": 71.60525973181878,
+      "buffers": {
+        "1366x768": 111
+      }
+    },
+    "motion": {
+      "frames": 95,
+      "seconds": 1.2485,
+      "fps": 75.29034841810173,
+      "buffers": {
+        "1366x768": 95
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "previous",
+    "still": {
+      "frames": 112,
+      "seconds": 1.545,
+      "fps": 71.84466019417476,
+      "buffers": {
+        "1366x768": 112
+      }
+    },
+    "motion": {
+      "frames": 96,
+      "seconds": 1.2376999999997207,
+      "fps": 76.75527187526981,
+      "buffers": {
+        "1366x768": 96
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "current",
+    "still": {
+      "frames": 111,
+      "seconds": 1.5357999999998138,
+      "fps": 71.62390936320702,
+      "buffers": {
+        "1366x768": 111
+      }
+    },
+    "motion": {
+      "frames": 95,
+      "seconds": 1.253,
+      "fps": 75.0199521149242,
+      "buffers": {
+        "1366x768": 95
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "previous",
+    "still": {
+      "frames": 112,
+      "seconds": 1.5425,
+      "fps": 71.96110210696921,
+      "buffers": {
+        "1366x768": 112
+      }
+    },
+    "motion": {
+      "frames": 96,
+      "seconds": 1.2166000000000932,
+      "fps": 78.0864704915278,
+      "buffers": {
+        "1366x768": 96
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "previous",
+    "still": {
+      "frames": 112,
+      "seconds": 1.543,
+      "fps": 71.93778353856125,
+      "buffers": {
+        "1366x768": 112
+      }
+    },
+    "motion": {
+      "frames": 95,
+      "seconds": 1.1963999999999069,
+      "fps": 78.56904045470354,
+      "buffers": {
+        "1366x768": 95
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "version": "current",
+    "still": {
+      "frames": 109,
+      "seconds": 1.5415,
+      "fps": 70.06162828413882,
+      "buffers": {
+        "1366x768": 109
+      }
+    },
+    "motion": {
+      "frames": 94,
+      "seconds": 1.3343999999999068,
+      "fps": 69.69424460432141,
+      "buffers": {
+        "1366x768": 94
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "previous",
+    "still": {
+      "frames": 70,
+      "seconds": 1.5417999999998138,
+      "fps": 44.752886236871404,
+      "buffers": {
+        "1920x1080": 70
+      }
+    },
+    "motion": {
+      "frames": 87,
+      "seconds": 1.874899999999907,
+      "fps": 45.86911301936331,
+      "buffers": {
+        "1920x1080": 63,
+        "1392x783": 24
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "current",
+    "still": {
+      "frames": 67,
+      "seconds": 1.53,
+      "fps": 43.13725490196078,
+      "buffers": {
+        "1920x1080": 67
+      }
+    },
+    "motion": {
+      "frames": 80,
+      "seconds": 1.8503999999999068,
+      "fps": 42.69347168180068,
+      "buffers": {
+        "1920x1080": 80
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "current",
+    "still": {
+      "frames": 69,
+      "seconds": 1.5262000000001863,
+      "fps": 44.55510418031169,
+      "buffers": {
+        "1920x1080": 69
+      }
+    },
+    "motion": {
+      "frames": 77,
+      "seconds": 1.6866000000000931,
+      "fps": 45.06106960749188,
+      "buffers": {
+        "1920x1080": 77
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "previous",
+    "still": {
+      "frames": 66,
+      "seconds": 1.5218999999999068,
+      "fps": 42.709770681387724,
+      "buffers": {
+        "1920x1080": 66
+      }
+    },
+    "motion": {
+      "frames": 79,
+      "seconds": 1.7435,
+      "fps": 44.73759678806997,
+      "buffers": {
+        "1920x1080": 79
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "current",
+    "still": {
+      "frames": 62,
+      "seconds": 1.5435,
+      "fps": 39.52057013281503,
+      "buffers": {
+        "1920x1080": 62
+      }
+    },
+    "motion": {
+      "frames": 75,
+      "seconds": 1.7886000000000932,
+      "fps": 41.37314100413516,
+      "buffers": {
+        "1920x1080": 75
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "previous",
+    "still": {
+      "frames": 67,
+      "seconds": 1.5526000000000932,
+      "fps": 42.50933917299758,
+      "buffers": {
+        "1920x1080": 67
+      }
+    },
+    "motion": {
+      "frames": 79,
+      "seconds": 1.709100000000093,
+      "fps": 45.63805511672562,
+      "buffers": {
+        "1920x1080": 79
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "previous",
+    "still": {
+      "frames": 68,
+      "seconds": 1.5512000000001862,
+      "fps": 43.19236719958223,
+      "buffers": {
+        "1920x1080": 68
+      }
+    },
+    "motion": {
+      "frames": 75,
+      "seconds": 1.773600000000093,
+      "fps": 41.72304916553683,
+      "buffers": {
+        "1920x1080": 75
+      }
+    },
+    "inactiveFrames": 0
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "version": "current",
+    "still": {
+      "frames": 66,
+      "seconds": 1.5438999999999068,
+      "fps": 42.10117235572506,
+      "buffers": {
+        "1920x1080": 66
+      }
+    },
+    "motion": {
+      "frames": 78,
+      "seconds": 1.816600000000093,
+      "fps": 42.386876582624716,
+      "buffers": {
+        "1920x1080": 78
+      }
+    },
+    "inactiveFrames": 0
+  }
+]

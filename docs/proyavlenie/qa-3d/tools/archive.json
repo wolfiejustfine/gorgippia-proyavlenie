@@ -1,0 +1,43 @@
+{
+  "browser": "159.0.8154.113",
+  "bytes": 13890222,
+  "errors": [],
+  "boxes": [
+    "Тайна первого негатива",
+    "По ту сторону стекла",
+    "После экспедиции",
+    "Подпись под светом",
+    "По линиям склейки"
+  ],
+  "sources": [
+    "https://museumanapa.ru/археологический-заповедник-горгипп-2/",
+    "https://felicina.ru/news/segodnya-otmechaet-jubilej-zasluzhennyj-rabotnik-kultury-kubani-zoya-nikolaevna-lemyakina/",
+    "https://museumanapa.ru/wp-content/uploads/2021/07/Горгиппийский-сборник.-2000-г.-2.pdf#page=9",
+    "https://kerchmuseum.ru/ru/publish/novye-izdaniya-muzeev-rossii-1.html",
+    "https://commons.wikimedia.org/wiki/File:Музей_Горгиппия._Экспонат._(14).jpg"
+  ],
+  "screens": [
+    "00-home",
+    "01-letter",
+    "02-boxes",
+    "03-folder",
+    "04-chest",
+    "05-lens",
+    "05b-bath",
+    "06-record",
+    "07-glass",
+    "08-time",
+    "09-light",
+    "10-shards",
+    "11-vessel",
+    "12-photo",
+    "13-album",
+    "14-touch",
+    "15-touch-puzzle",
+    "16-landscape"
+  ],
+  "route": 1439405,
+  "persistence": true,
+  "touch": true,
+  "ok": true
+}

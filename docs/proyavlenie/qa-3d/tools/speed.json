@@ -1,0 +1,399 @@
+{
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "runs": [
+    {
+      "version": "desk",
+      "width": 1366,
+      "height": 768,
+      "pass": 1,
+      "bytes": 13846344,
+      "start": 5483.700000000186,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1366,
+        768
+      ],
+      "room": {
+        "ms": 2336,
+        "frames": 249,
+        "webgl": 175,
+        "raf": 106.15,
+        "worldFPS": 74.7,
+        "p95ms": 14
+      },
+      "rest": {
+        "ms": 1801,
+        "frames": 260,
+        "webgl": 130,
+        "raf": 143.81,
+        "worldFPS": 71.91,
+        "p95ms": 7
+      },
+      "paper": {
+        "ms": 2316,
+        "frames": 314,
+        "webgl": 13,
+        "raf": 135.18,
+        "worldFPS": 46.64,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1099,
+        "frames": 159,
+        "webgl": 0,
+        "raf": 143.82,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      }
+    },
+    {
+      "version": "tools",
+      "width": 1366,
+      "height": 768,
+      "pass": 1,
+      "bytes": 13890222,
+      "start": 4235.299999999814,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1366,
+        768
+      ],
+      "room": {
+        "ms": 2302,
+        "frames": 263,
+        "webgl": 167,
+        "raf": 113.83,
+        "worldFPS": 72.34,
+        "p95ms": 14
+      },
+      "rest": {
+        "ms": 1808,
+        "frames": 243,
+        "webgl": 131,
+        "raf": 133.86,
+        "worldFPS": 71.91,
+        "p95ms": 13.8
+      },
+      "paper": {
+        "ms": 2323,
+        "frames": 335,
+        "webgl": 0,
+        "raf": 143.8,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "lens": {
+        "ms": 2309,
+        "frames": 332,
+        "webgl": 0,
+        "raf": 143.38,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1106,
+        "frames": 159,
+        "webgl": 0,
+        "raf": 142.91,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      }
+    },
+    {
+      "version": "tools",
+      "width": 1366,
+      "height": 768,
+      "pass": 2,
+      "bytes": 13890222,
+      "start": 3351,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1366,
+        768
+      ],
+      "room": {
+        "ms": 2329,
+        "frames": 172,
+        "webgl": 118,
+        "raf": 73.41,
+        "worldFPS": 50.23,
+        "p95ms": 20.9
+      },
+      "rest": {
+        "ms": 1801,
+        "frames": 260,
+        "webgl": 130,
+        "raf": 143.82,
+        "worldFPS": 71.91,
+        "p95ms": 7
+      },
+      "paper": {
+        "ms": 2309,
+        "frames": 333,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7
+      },
+      "lens": {
+        "ms": 2330,
+        "frames": 322,
+        "webgl": 0,
+        "raf": 137.8,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1106,
+        "frames": 160,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      }
+    },
+    {
+      "version": "desk",
+      "width": 1366,
+      "height": 768,
+      "pass": 2,
+      "bytes": 13846344,
+      "start": 3197.100000000559,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1366,
+        768
+      ],
+      "room": {
+        "ms": 2336,
+        "frames": 299,
+        "webgl": 185,
+        "raf": 127.55,
+        "worldFPS": 78.99,
+        "p95ms": 13.9
+      },
+      "rest": {
+        "ms": 1801,
+        "frames": 204,
+        "webgl": 103,
+        "raf": 112.72,
+        "worldFPS": 56.64,
+        "p95ms": 7.1
+      },
+      "paper": {
+        "ms": 2329,
+        "frames": 311,
+        "webgl": 0,
+        "raf": 133.08,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1113,
+        "frames": 161,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      }
+    },
+    {
+      "version": "desk",
+      "width": 1920,
+      "height": 1080,
+      "pass": 1,
+      "bytes": 13846344,
+      "start": 3526.7999999998137,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1920,
+        1080
+      ],
+      "room": {
+        "ms": 2357,
+        "frames": 131,
+        "webgl": 94,
+        "raf": 55.15,
+        "worldFPS": 39.45,
+        "p95ms": 34.8
+      },
+      "rest": {
+        "ms": 1801,
+        "frames": 115,
+        "webgl": 78,
+        "raf": 63.3,
+        "worldFPS": 43.77,
+        "p95ms": 20.9
+      },
+      "paper": {
+        "ms": 2329,
+        "frames": 336,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1099,
+        "frames": 159,
+        "webgl": 0,
+        "raf": 143.82,
+        "worldFPS": 0,
+        "p95ms": 7
+      }
+    },
+    {
+      "version": "tools",
+      "width": 1920,
+      "height": 1080,
+      "pass": 1,
+      "bytes": 13890222,
+      "start": 3564.899999999441,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1920,
+        1080
+      ],
+      "room": {
+        "ms": 2350,
+        "frames": 101,
+        "webgl": 99,
+        "raf": 42.55,
+        "worldFPS": 41.82,
+        "p95ms": 27.9
+      },
+      "rest": {
+        "ms": 1794,
+        "frames": 78,
+        "webgl": 78,
+        "raf": 42.92,
+        "worldFPS": 42.92,
+        "p95ms": 27.9
+      },
+      "paper": {
+        "ms": 2322,
+        "frames": 335,
+        "webgl": 0,
+        "raf": 143.82,
+        "worldFPS": 0,
+        "p95ms": 7
+      },
+      "lens": {
+        "ms": 2309,
+        "frames": 322,
+        "webgl": 0,
+        "raf": 139.05,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1092,
+        "frames": 158,
+        "webgl": 0,
+        "raf": 143.83,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      }
+    },
+    {
+      "version": "tools",
+      "width": 1920,
+      "height": 1080,
+      "pass": 2,
+      "bytes": 13890222,
+      "start": 3333.5,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1920,
+        1080
+      ],
+      "room": {
+        "ms": 2350,
+        "frames": 111,
+        "webgl": 99,
+        "raf": 46.81,
+        "worldFPS": 41.82,
+        "p95ms": 27.9
+      },
+      "rest": {
+        "ms": 1801,
+        "frames": 113,
+        "webgl": 77,
+        "raf": 62.19,
+        "worldFPS": 43.2,
+        "p95ms": 21
+      },
+      "paper": {
+        "ms": 2322,
+        "frames": 335,
+        "webgl": 0,
+        "raf": 143.82,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "lens": {
+        "ms": 2316,
+        "frames": 334,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7
+      },
+      "deskIdle": {
+        "ms": 1099,
+        "frames": 159,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7
+      }
+    },
+    {
+      "version": "desk",
+      "width": 1920,
+      "height": 1080,
+      "pass": 2,
+      "bytes": 13846344,
+      "start": 3391.399999999441,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "buffer": [
+        1920,
+        1080
+      ],
+      "room": {
+        "ms": 2329,
+        "frames": 133,
+        "webgl": 102,
+        "raf": 56.67,
+        "worldFPS": 43.75,
+        "p95ms": 27.8
+      },
+      "rest": {
+        "ms": 1655,
+        "frames": 65,
+        "webgl": 65,
+        "raf": 38.68,
+        "worldFPS": 38.68,
+        "p95ms": 27.8
+      },
+      "paper": {
+        "ms": 2378,
+        "frames": 323,
+        "webgl": 0,
+        "raf": 135.41,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      },
+      "deskIdle": {
+        "ms": 1099,
+        "frames": 159,
+        "webgl": 0,
+        "raf": 143.81,
+        "worldFPS": 0,
+        "p95ms": 7.1
+      }
+    }
+  ],
+  "ok": true
+}

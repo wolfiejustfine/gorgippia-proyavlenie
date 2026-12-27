@@ -1,0 +1,26 @@
+{
+  "browser": "159.0.8154.113",
+  "bytes": 13890222,
+  "sha256": "1d85b6a33e433443a5a12bd71cf53c98a08e325ec3328fb822d864b787998207",
+  "errors": [],
+  "records": [],
+  "screens": [
+    "unmarked",
+    "sketch",
+    "rub",
+    "fieldwork"
+  ],
+  "checks": [
+    "table hood follows pointer in both axes",
+    "switch persists when returning to the desk",
+    "specimen protected from graphite",
+    "compare after inserting an empty sheet",
+    "five folders open, no automatic discoveries",
+    "graphite at DPR 1.25",
+    "lens alignment and graphite {\"dpr\":1.25,\"error\":0.00006936558908777037,\"nonempty\":true,\"equal\":true}",
+    "lens alignment and graphite {\"dpr\":1.25,\"error\":0.00022328212678587663,\"nonempty\":true,\"equal\":true}",
+    "lens alignment and graphite {\"dpr\":1.25,\"error\":0.00006151014517439689,\"nonempty\":true,\"equal\":true}",
+    "lens alignment and graphite {\"dpr\":1.25,\"error\":0.00015409926544651366,\"nonempty\":true,\"equal\":true}"
+  ],
+  "ok": true
+}

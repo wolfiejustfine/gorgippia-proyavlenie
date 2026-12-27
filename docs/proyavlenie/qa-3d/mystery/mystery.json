@@ -1,0 +1,84 @@
+{
+  "browser": "159.0.8154.113",
+  "bytes": 13818087,
+  "errors": [],
+  "records": [
+    [
+      "mouse",
+      1,
+      1
+    ],
+    [
+      "mouse",
+      2,
+      2
+    ],
+    [
+      "mouse",
+      3,
+      3
+    ],
+    [
+      "mouse",
+      4,
+      4
+    ],
+    [
+      "mouse",
+      5,
+      5
+    ],
+    [
+      "touch",
+      5,
+      1
+    ],
+    [
+      "touch",
+      4,
+      2
+    ],
+    [
+      "touch",
+      2,
+      3
+    ],
+    [
+      "touch",
+      3,
+      4
+    ],
+    [
+      "touch",
+      1,
+      5
+    ]
+  ],
+  "screens": [
+    "00-home",
+    "01-seal",
+    "02-letter",
+    "03-shelf",
+    "04-folder",
+    "05-lens",
+    "06-reverse",
+    "07-brush",
+    "08-match",
+    "09-book",
+    "10-trace",
+    "11-map",
+    "12-bands",
+    "13-fabric",
+    "14-notes",
+    "15-label",
+    "16-result",
+    "17-touch",
+    "18-touch-map",
+    "19-touch-label",
+    "20-landscape"
+  ],
+  "persistence": true,
+  "previousArchive": true,
+  "touch": true,
+  "ok": true
+}

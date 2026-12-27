@@ -1,0 +1,40 @@
+[
+  {
+    "width": 1366,
+    "version": "desk",
+    "ready_ms": 4340.4,
+    "room": 76.8,
+    "rest": 64.3,
+    "paper": 134.1,
+    "deskIdle": 0.0
+  },
+  {
+    "width": 1366,
+    "version": "tools",
+    "ready_ms": 3793.1,
+    "room": 61.3,
+    "rest": 71.9,
+    "paper": 143.8,
+    "lens": 140.6,
+    "deskIdle": 0.0
+  },
+  {
+    "width": 1920,
+    "version": "desk",
+    "ready_ms": 3459.1,
+    "room": 41.6,
+    "rest": 41.2,
+    "paper": 139.6,
+    "deskIdle": 0.0
+  },
+  {
+    "width": 1920,
+    "version": "tools",
+    "ready_ms": 3449.2,
+    "room": 41.8,
+    "rest": 43.1,
+    "paper": 143.8,
+    "lens": 141.4,
+    "deskIdle": 0.0
+  }
+]

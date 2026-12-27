@@ -1,0 +1,148 @@
+{
+  "errors": [],
+  "expectedNoContext": [
+    "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+    "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+    "THREE.WebGLRenderer: Error creating WebGL context."
+  ],
+  "rgb": [
+    {
+      "detail": {
+        "pages": {
+          "luma": 101.39,
+          "rms": 5.54
+        },
+        "tin": {
+          "luma": 67.11,
+          "rms": 7.05
+        },
+        "bristles": {
+          "luma": 61.52,
+          "rms": 7.89
+        },
+        "tip": {
+          "luma": 92.27,
+          "rms": 8.68
+        },
+        "card": {
+          "luma": 223.04,
+          "rms": 4.22
+        },
+        "envelope": {
+          "luma": 155.86,
+          "rms": 4.24
+        },
+        "collar": {
+          "luma": 41.55,
+          "rms": 3.42
+        },
+        "shadow": {
+          "luma": 89.51,
+          "rms": 5.35
+        }
+      },
+      "width": 1920,
+      "height": 1080,
+      "all": [
+        92.14,
+        68.79,
+        53.37
+      ],
+      "boxes": [
+        105.98,
+        63.64,
+        31.8
+      ],
+      "letter": [
+        233.7,
+        199.54,
+        144.04
+      ],
+      "sea": [
+        89.44,
+        103.22,
+        137.29
+      ],
+      "metal": [
+        53.47,
+        47.8,
+        52.47
+      ],
+      "paper": [
+        218.76,
+        179.38,
+        123.66
+      ]
+    },
+    {
+      "detail": {
+        "pages": {
+          "luma": 94.22,
+          "rms": 9.1
+        },
+        "tin": {
+          "luma": 72.99,
+          "rms": 4.67
+        },
+        "bristles": {
+          "luma": 78.65,
+          "rms": 6.26
+        },
+        "tip": {
+          "luma": 107.19,
+          "rms": 10.21
+        },
+        "card": {
+          "luma": 222.92,
+          "rms": 4.24
+        },
+        "envelope": {
+          "luma": 155.66,
+          "rms": 4.24
+        },
+        "collar": {
+          "luma": 41.54,
+          "rms": 3.41
+        },
+        "shadow": {
+          "luma": 89.43,
+          "rms": 5.33
+        }
+      },
+      "width": 1920,
+      "height": 1080,
+      "all": [
+        92.67,
+        69.36,
+        54.2
+      ],
+      "boxes": [
+        105.91,
+        63.58,
+        31.77
+      ],
+      "letter": [
+        233.59,
+        199.39,
+        143.91
+      ],
+      "sea": [
+        89.65,
+        103.52,
+        137.92
+      ],
+      "metal": [
+        53.46,
+        47.79,
+        52.47
+      ],
+      "paper": [
+        218.65,
+        179.22,
+        123.53
+      ]
+    }
+  ],
+  "fourCores": true,
+  "noWebGL": true
+}

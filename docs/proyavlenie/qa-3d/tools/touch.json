@@ -1,0 +1,59 @@
+{
+  "browser": "159.0.8154.113",
+  "bytes": 13890222,
+  "sha256": "1d85b6a33e433443a5a12bd71cf53c98a08e325ec3328fb822d864b787998207",
+  "errors": [],
+  "records": [
+    [
+      "touch",
+      5,
+      1
+    ],
+    [
+      "touch",
+      4,
+      2
+    ],
+    [
+      "touch",
+      2,
+      3
+    ],
+    [
+      "touch",
+      3,
+      4
+    ],
+    [
+      "touch",
+      1,
+      5
+    ]
+  ],
+  "screens": [
+    "phone-small",
+    "phone-map",
+    "phone-survey",
+    "phone-wide",
+    "phone-gold",
+    "phone-pair"
+  ],
+  "checks": [
+    "box 5 touch",
+    "fit 320x568 hint",
+    "fit 390x844 pencil",
+    "touch tracing",
+    "touch eraser",
+    "finger below optical centre",
+    "box 4 touch",
+    "box 2 touch",
+    "fit 390x844 ruler",
+    "touch pencil and ruler",
+    "fit 844x390 ruler",
+    "box 3 touch",
+    "box 1 touch",
+    "pinch two fingers"
+  ],
+  "touch": true,
+  "ok": true
+}

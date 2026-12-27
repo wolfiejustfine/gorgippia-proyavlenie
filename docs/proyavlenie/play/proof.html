@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>За кадром · Проявление</title>
+<style>
+@font-face{font-family:Golos;src:url("@body@")}@font-face{font-family:Golos;src:url("@numbers@");unicode-range:U+0000-00ff}
+@font-face{font-family:CG;src:url("@head@")}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e7bc84;--paper:#ffeace}
+body{margin:0;color:var(--paper);font:16px/1.45 Golos,Arial,sans-serif;background:radial-gradient(ellipse at 30% 46%,#43271e 0,#1d1614 44%,#100e0e 83%);min-height:100svh;display:grid;align-content:center}
+main{width:min(91%,1480px,174vh);margin:auto;padding:18px 0}
+header,footer,.index,.buttons{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header,footer{font-size:13px;color:#c5ae96}
+header{padding-bottom:17px;border-bottom:1px solid #ffffff29}
+.brand{font:500 27px/1 CG,Georgia,serif;color:#f6e2c7}
+.tag,.index,.framecode{font-size:11px;font-weight:500;letter-spacing:.15em;text-transform:uppercase}
+section{display:grid;grid-template-columns: minmax(0,2.4fr) minmax(268px,1fr);align-items:center;gap:5%;padding:clamp(22px,4vh,74px) 0}
+.mount{position:relative;background:#181411;padding:clamp(16px,2.25vw,35px) 1.65%;box-shadow:0 12px 35px #000b,inset 0 0 1px #e6a668;border-radius:4px;transition:background .6s}
+.mount:before,.mount:after{content:'';position:absolute;inset:2.6% 3% auto;height:2.35%;background:repeating-linear-gradient(90deg,#c59e68 0 1.57%,transparent 1.57% 3.03%);opacity:.81}
+.mount:after{top:auto;bottom:2.6%}
+#photo{display:block;width:100%;aspect-ratio:1672/941;position:relative;overflow:hidden;cursor:crosshair;touch-action:none;user-select:none;isolation:isolate}
+#photo img{width:100%;position:absolute;inset:0;pointer-events:none}
+#first{filter:grayscale(1) invert(1) sepia(.65) brightness(.83) contrast(.95)}
+#lens{position:absolute;width:25%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px #302019,0 0 0 4px #ba8451,0 0 0 6px #39281d,0 8px 18px 5px #000b,inset 0 0 16px #28160abb;pointer-events:none;transform:translate(-50%,-50%);background:radial-gradient(ellipse at 30% 15%,#fdfaff26,transparent 58%)}
+#lens:before,#lens:after{content:'';position:absolute;left:50%;top:50%;width:18px;height:1px;transform:translate(-50%,-50%);background:white;box-shadow:0 0 3px #21130d}
+#lens:after{transform:translate(-50%,-50%) rotate(90deg)}
+#glass{filter:sepia(.4) saturate(.72);transform-origin:0 0}
+#clock{position:absolute;inset:0;display:grid;place-items:center;font:500 clamp(54px,9vw,140px) Golos;background:#15100b50;text-shadow:0 2px 15px #16120d}
+[hidden]{display:none!important}
+.framecode{margin:16px 0 0;display:flex;justify-content:space-between;color:#c8aa82;font-size:10px}
+.index{color:var(--gold);justify-content:flex-start}
+.track{display:flex;gap:4px}
+.track i{width:28px;height:3px;background:#584737}
+.track .lit{background:var(--gold)}
+h1{font:500 clamp(43px,4.35vw,76px)/.95 CG,Georgia,serif;margin:23px 0 21px;letter-spacing:-.03em;text-wrap:balance}
+p{margin:0;color:#e3d3c3;text-wrap:pretty;font-size:clamp(16px,1.21vw,20px)}
+#reply{font-size:14px;min-height:3.3em;margin:19px 0 10px;color:#eec38c}
+button{color:inherit;background:none;border:0;font:inherit;cursor:pointer;padding:9px 0;min-height:44px}
+button:focus-visible,#photo:focus-visible{outline:2px solid #ffd69f;outline-offset:3px}
+.buttons{justify-content:flex-start;flex-wrap:wrap;font-size:14px}
+#action{background:var(--paper);color:#28180e;padding:12px 20px;font-weight:550;border-radius:3px}
+#action:hover{background:#fff5e8}
+#help,footer button{border-bottom:1px solid #b3987366}
+footer{padding-top:10px;border-top:1px solid #ffffff29}
+body[data-stage="1"] #first,body[data-stage="2"] #first{filter:grayscale(1) sepia(.3)}
+body[data-stage="3"] #first{animation:print 1.45s ease both}
+body[data-stage="3"] .mount{background:#edddbf}
+body[data-stage="3"] .mount:after,body[data-stage="3"] .mount:before{display:none}
+body[data-stage="3"] #photo,body[data-stage="2"] #photo{cursor:default;touch-action:auto}
+@keyframes print{0%{opacity:0;filter:grayscale(1) brightness(2)}55%{opacity:1;filter:grayscale(1)}100%{filter:none}}
+@media(max-width:850px){
+ main{width:92%;padding:19px 0}section{display:flex;flex-direction:column;align-items:stretch;gap:23px;padding:24px 0}
+ aside{display:grid;grid-template-columns:1fr auto;column-gap:8px;align-items:center}
+ .index{grid-column:1/-1}h1{font-size:clamp(39px,7vw,52px);margin:12px 0;grid-column:1/-1}
+ p,.buttons{grid-column:1/-1}#reply{margin:10px 0;min-height:2.9em}.tag{font-size:9px;letter-spacing:.09em;text-align:right}
+ footer{font-size:11px;gap:10px}.framecode{margin-top:11px;font-size:9px}footer button{white-space:nowrap}
+ .brand{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<body data-stage="0">
+<main>
+<header><span class="brand">Проявление</span><span class="tag">Горгиппия &nbsp; / &nbsp; Репетиция финала</span></header>
+<section>
+<div>
+<div class="mount">
+<div id="photo" tabindex="0" role="application" aria-label="Лупа. Перемещайте стрелками, подтвердите клавишей Enter.">
+<img id="first" src="@gather@" alt="Шесть коллег у раскопа"><img id="glass" src="@portrait@" alt=""><div id="lens"></div><div id="clock" hidden></div>
+</div></div>
+<div class="framecode"><span id="frame">01 А · Негатив</span><span id="lensLabel">Лупа · кадр 02</span></div>
+</div>
+<aside>
+<div class="index"><span class="track"><i></i><i></i><i></i></span><span id="step"></span></div>
+<h1></h1>
+<p id="ask"></p><p id="reply" aria-live="polite"></p>
+<div class="buttons"><button id="action"></button><button id="help">Подсказка</button></div>
+</aside>
+</section>
+<footer><span>Постановочные кадры · Персонажи вымышлены</span><button id="reset">Начать заново</button></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s)
+const photo=$('#photo'),first=$('#first'),glass=$('#glass'),lens=$('#lens'),clock=$('#clock')
+const action=$('#action'),help=$('#help'),reply=$('#reply'),initial=first.src
+const steps=[
+ ['Кто за кадром?','Перед вами первый негатив. В лупе виден второй снимок. Кто появился на нём?','Отметить место','01 А · Негатив','Лупа · кадр 02'],
+ ['Что его выдаёт?','В кадре появился седьмой человек. Найдите на снимке предмет, который подскажет, чем он занимается.','Отметить предмет','02 А · Отпечаток','Лупа · детали'],
+ ['Соберите всех','Фотоаппарат на ремне! Как сделать так, чтобы фотограф успел встать рядом с коллегами?','Автоспуск · 3 с','Видоискатель','1/250   ·   F 5.6'],
+ ['Все семеро','На этот раз в альбоме есть и тот, кто обычно остаётся за кадром. Кого в вашей семье редко видно на общих снимках?','Сравнить кадры','Анапа · 2027','Репетиция финала']
+]
+let stage=0,x=.35,y=.43,timer=0,misses=0,comparing=false,down=false
+function focusLens(){
+ const zoom=stage===1?1.95:1.28
+ const w=photo.clientWidth,h=photo.clientHeight
+ const r=Math.max(50,w*.128)
+ lens.style.cssText='left:'+x*100+'%;top:'+y*100+'%;width:'+r*2+'px'
+ glass.style.transform='translate('+x*(1-zoom)*100+'%,'+y*(1-zoom)*100+'%) scale('+zoom+')'
+ glass.style.clipPath='circle('+r/zoom+'px at '+x*w+'px '+y*h+'px)'
+}
+function set(i){
+ clearInterval(timer);timer=0;stage=i;misses=0;comparing=false;down=false
+ const [title,ask,act,frame,label]=steps[i]
+ document.body.dataset.stage=i
+ first.src=i===1||i===3?glass.src:initial
+ first.alt=i===1||i===3?'Семь человек у раскопа':'Шесть коллег у раскопа'
+ $('#step').textContent=i===3?'Готово':'0'+(i+1)+' / 03'
+ document.querySelectorAll('.track i').forEach((el,k)=>el.classList.toggle('lit',k<=i))
+ $('h1').textContent=title;$('#ask').textContent=ask;$('#frame').textContent=frame;$('#lensLabel').textContent=label
+ reply.textContent=i<2?'Ведите лупу мышью, пальцем или стрелками. Нажмите на находку или Enter.':''
+ action.textContent=act;help.hidden=i===3;help.textContent=i===2?'Снять сразу':'Подсказка'
+ clock.hidden=true;action.disabled=help.disabled=false
+ lens.hidden=glass.hidden=i>=2;photo.tabIndex=i>=2?-1:0
+ x=i===1?.59:.35;y=i===1?.36:.43;focusLens()
+}
+function mark(){
+ if(stage>=2)return
+ const head=((x-.693)/.052)**2+((y-.276)/.109)**2<1
+ const body=x>.716&&x<.839&&y>.36&&y<.99
+ const camera=((x-.746)/.046)**2+((y-.595)/.077)**2<1
+ if(stage===0&&(head||body)||stage===1&&camera){set(stage+1);if(stage===1)photo.focus({preventScroll:true});else action.focus({preventScroll:true});return}
+ misses++
+ if(stage===0)reply.textContent=misses>1?'Посмотрите, где справа за перилами видна кладка.':'Здесь состав группы не изменился. Поищите свободное место рядом с коллегами.'
+ else reply.textContent=body||head?'Вы рядом. Проследите, где сходятся два ремешка на рубашке.':'Рассмотрите одежду седьмого человека. Что висит у него на груди?'
+}
+function move(e){
+ const b=photo.getBoundingClientRect()
+ x=Math.max(0,Math.min(1,(e.clientX-b.left)/b.width));y=Math.max(0,Math.min(1,(e.clientY-b.top)/b.height));focusLens()
+}
+photo.onpointerdown=e=>{if(stage<2&&e.isPrimary){photo.setPointerCapture(e.pointerId);down=true;move(e)}}
+photo.onpointermove=e=>{if(stage<2&&(e.pointerType==='mouse'||down)&&e.isPrimary)move(e)}
+photo.onpointercancel=()=>down=false
+photo.onpointerup=e=>{if(!down||!e.isPrimary)return;down=false;move(e);mark()}
+document.onkeydown=e=>{
+ if(stage>=2||e.ctrlKey||e.altKey||e.metaKey)return
+ if(e.key.startsWith('Arrow')){
+   e.preventDefault();const step=e.shiftKey?.01:.035
+   x=Math.min(1,Math.max(0,x+step*((e.key==='ArrowRight')-(e.key==='ArrowLeft'))))
+   y=Math.min(1,Math.max(0,y+step*((e.key==='ArrowDown')-(e.key==='ArrowUp'))))
+   focusLens()
+ }else if((e.key==='Enter'||e.key===' ')&&e.target.tagName!=='BUTTON'&&!e.repeat){e.preventDefault();mark()}
+}
+help.onclick=()=>{
+ if(stage===2){reply.textContent='На снимке шестеро. Фотограф всё ещё за камерой. Дайте ему несколько секунд.';return}
+ x=stage===0?.655:.732;y=stage===0?.31:.49;focusLens()
+ reply.textContent=stage===0?'У правого края группы появился ещё один силуэт. Отметьте его.':'Ищите круглый объектив чуть ниже центра лупы.'
+ photo.focus({preventScroll:true})
+}
+action.onclick=()=>{
+ if(stage<2)return mark()
+ if(stage===3){
+   comparing=!comparing;first.src=comparing?initial:glass.src
+   first.alt=comparing?'Шесть человек у раскопа':'Семь человек у раскопа'
+   action.textContent=comparing?'Вернуть фотографа':'Сравнить кадры'
+   $('#frame').textContent=comparing?'Первый кадр · шестеро':'Анапа · 2027';return
+ }
+ let t=3;clock.hidden=false;clock.textContent=t;action.disabled=help.disabled=true
+ reply.textContent='Успеет?'
+ timer=setInterval(()=>{if(--t)clock.textContent=t;else set(3)},1000)
+}
+$('#reset').onclick=()=>set(0)
+window.addEventListener('resize',focusLens);set(0)
+</script></body></html>

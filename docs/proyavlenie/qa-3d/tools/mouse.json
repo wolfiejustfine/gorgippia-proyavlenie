@@ -1,0 +1,91 @@
+{
+  "browser": "159.0.8154.113",
+  "bytes": 13890222,
+  "sha256": "1d85b6a33e433443a5a12bd71cf53c98a08e325ec3328fb822d864b787998207",
+  "errors": [],
+  "records": [
+    [
+      "mouse",
+      1,
+      1
+    ],
+    [
+      "mouse",
+      2,
+      2
+    ],
+    [
+      "mouse",
+      3,
+      3
+    ],
+    [
+      "mouse",
+      4,
+      4
+    ],
+    [
+      "mouse",
+      5,
+      5
+    ]
+  ],
+  "screens": [
+    "intro",
+    "cabinet",
+    "lamp-direct",
+    "lamp-side",
+    "lamp-off",
+    "letter",
+    "shelf",
+    "folder",
+    "first",
+    "glass-front",
+    "glass-back",
+    "glass-cold",
+    "glass-inventory",
+    "glass-book",
+    "measure-a",
+    "measure-b",
+    "pencil-on",
+    "eraser",
+    "combined",
+    "glass-trace",
+    "trace-away",
+    "trace-return",
+    "bands",
+    "cloth",
+    "notebook",
+    "own-notes",
+    "desk",
+    "draft",
+    "result"
+  ],
+  "checks": [
+    "physical hinge",
+    "physical switch",
+    "fit 1920",
+    "pickup is not evidence",
+    "box 1 mouse",
+    "reverse retained",
+    "dust cleared by hand",
+    "translucency",
+    "box 2 mouse",
+    "observation requires comparison",
+    "free rotation of survey",
+    "pivot at zero",
+    "edge snap after rotation",
+    "partial erase",
+    "undo erase",
+    "box 3 mouse",
+    "box 4 mouse",
+    "five folders + two additional drawings",
+    "box 5 mouse",
+    "reload positions, graphite, light, versions and reflection",
+    "revisable incorrect location",
+    "new case",
+    "album isolated"
+  ],
+  "previousArchive": true,
+  "ok": true
+}

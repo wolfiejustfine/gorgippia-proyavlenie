@@ -1,0 +1,158 @@
+[
+  {
+    "dir": "archive/before-boxes/demo-3d",
+    "width": 1366,
+    "height": 768,
+    "bytes": 13225993,
+    "loading": 4440.699999999721,
+    "surfaces": {
+      "1366x768": 251
+    },
+    "frames": 251,
+    "seconds": 3.4913000000000003,
+    "fps": 71.60656488986909
+  },
+  {
+    "dir": "demo-3d",
+    "width": 1366,
+    "height": 768,
+    "bytes": 13235304,
+    "loading": 2946.8000000002794,
+    "surfaces": {
+      "1366x768": 252
+    },
+    "frames": 253,
+    "seconds": 3.5115999999999996,
+    "fps": 71.76215969928239
+  },
+  {
+    "dir": "demo-3d",
+    "width": 1366,
+    "height": 768,
+    "bytes": 13235304,
+    "loading": 2732.5,
+    "surfaces": {
+      "1366x768": 251
+    },
+    "frames": 252,
+    "seconds": 3.4974000000000007,
+    "fps": 71.76759878767082
+  },
+  {
+    "dir": "archive/before-boxes/demo-3d",
+    "width": 1366,
+    "height": 768,
+    "bytes": 13225993,
+    "loading": 2504.2000000001863,
+    "surfaces": {
+      "1366x768": 252
+    },
+    "frames": 252,
+    "seconds": 3.4976000000000003,
+    "fps": 71.76349496797803
+  },
+  {
+    "dir": "demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13235304,
+    "loading": 2775.100000000093,
+    "surfaces": {
+      "1920x1080": 163
+    },
+    "frames": 163,
+    "seconds": 3.4766999999999997,
+    "fps": 46.59590991457417
+  },
+  {
+    "dir": "archive/before-boxes/demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13225993,
+    "loading": 2523.399999999907,
+    "surfaces": {
+      "1920x1080": 167
+    },
+    "frames": 168,
+    "seconds": 3.4838,
+    "fps": 47.93616166255239
+  },
+  {
+    "dir": "archive/before-boxes/demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13225993,
+    "loading": 2447,
+    "surfaces": {
+      "1920x1080": 177
+    },
+    "frames": 178,
+    "seconds": 3.4977000000000005,
+    "fps": 50.604683077450886
+  },
+  {
+    "dir": "demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13235304,
+    "loading": 2677.899999999907,
+    "surfaces": {
+      "1920x1080": 167
+    },
+    "frames": 167,
+    "seconds": 3.4838999999999998,
+    "fps": 47.64775108355579
+  },
+  {
+    "dir": "archive/before-boxes/demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13225993,
+    "loading": 2483.399999999907,
+    "surfaces": {
+      "1920x1080": 172
+    },
+    "frames": 173,
+    "seconds": 3.4907,
+    "fps": 49.2737846277251
+  },
+  {
+    "dir": "demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13235304,
+    "loading": 2664.899999999907,
+    "surfaces": {
+      "1920x1080": 168
+    },
+    "frames": 168,
+    "seconds": 3.4835,
+    "fps": 47.940289938280465
+  },
+  {
+    "dir": "demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13235304,
+    "loading": 2826.1999999997206,
+    "surfaces": {
+      "1920x1080": 154
+    },
+    "frames": 154,
+    "seconds": 3.4838,
+    "fps": 43.91756128365578
+  },
+  {
+    "dir": "archive/before-boxes/demo-3d",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 13225993,
+    "loading": 2522.7999999998137,
+    "surfaces": {
+      "1920x1080": 163
+    },
+    "frames": 164,
+    "seconds": 3.4767999999999994,
+    "fps": 46.88219052001841
+  }
+]

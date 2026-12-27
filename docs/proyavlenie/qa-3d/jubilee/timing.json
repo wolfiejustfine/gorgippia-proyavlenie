@@ -1,0 +1,30 @@
+{
+  "browser": "Chrome 159.0.8154.113",
+  "offline": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "versions": {
+    "seam": {
+      "bytes": 21127196,
+      "sha256": "5be77010b6be71a35ae72bad81fb4be24da95b378a1223bc65e4789f79b772de",
+      "readyMs": [
+        7496,
+        4642,
+        4271
+      ],
+      "medianMs": 4642
+    },
+    "jubilee": {
+      "bytes": 21166036,
+      "sha256": "6f0a3b557bcb14f6bd7ef80878cc86b83a1ec646a91515890f15b888da830459",
+      "readyMs": [
+        4304,
+        4247,
+        4466
+      ],
+      "medianMs": 4304
+    }
+  }
+}
