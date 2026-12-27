@@ -1,0 +1,65 @@
+/* Display the cover immediately, even while the 3D scene is still downloading. */
+#arrival {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: clamp(12px, 2.8vh, 30px);
+  color: #f7eaca;
+  background: #100b07;
+  font: 16px/1.5 "Golos Text Variable", system-ui, sans-serif;
+  text-align: center;
+}
+#arrival img {
+  width: min(100vw, 164vh, 1680px);
+  height: auto;
+  max-height: 68vh;
+  object-fit: contain;
+}
+#arrivalStatus { letter-spacing: .04em }
+#arrivalStatus::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-top: .75rem;
+  background: linear-gradient(90deg, transparent, #edc079, transparent) center / 70% 100% no-repeat;
+  animation: lamp 2.5s ease-in-out infinite alternate;
+}
+@keyframes lamp { from { background-position: -130% } to { background-position: 230% } }
+@media (prefers-reduced-motion: reduce) { #arrivalStatus::after { animation: none } }
+#arrival a { font-size: .9em; color: #e0c599; text-underline-offset: .3em }
+body:has(#preparing[hidden]) #arrival { display: none }
+
+/* The live 3D menu continues the cover, without an extra launch step. */
+#dmIntro::before {
+  content: "";
+  position: absolute;
+  inset: clamp(8px,1.3vw,26px);
+  border: 1px solid #e6ba764d;
+  pointer-events: none;
+}
+#dmIntro::after {
+  content: "";
+  position: absolute;
+  top: 4.5vh;
+  right: var(--edgeD);
+  width: clamp(75px, min(9vw, 17vh), 164px);
+  aspect-ratio: 1;
+  background: url(./anniversary.svg) center/contain no-repeat;
+  transform: rotate(9deg);
+  filter: drop-shadow(0 1px 5px #0e0702);
+  pointer-events: none;
+}
+@media (max-width: 660px) and (orientation: portrait) {
+  #dmIntro::after { width: 16vw; top: 3.6vh; right: 5vw }
+  #dmIntro .dmLogo { max-width: 70vw; font-size: min(.95em, 3.55vw); gap: 2.7vw }
+  #dmIntro .dmLogo svg { flex: 0 0 10.5vw }
+  #dmIntro .dmTail { bottom: max(2vh, env(safe-area-inset-bottom)) }
+}
+@media (max-height: 520px) {
+  #dmIntro::after { width: 16vh }
+  #dmIntro::before { inset: 6px }
+}

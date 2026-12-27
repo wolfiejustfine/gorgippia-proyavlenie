@@ -298,5 +298,7 @@ src+=[reports/(k+'.json') for k in tests]
 src+=[Path(name) for name in ['AGENTS.md','START-HERE.md','NEW-CHAT.txt','HISTORY.md','.gitattributes']]
 src+=[doc/'release'/name for name in ['README.md','manifest.json','history.json']]
 src+=sorted((doc/'qa-3d/video').glob('*.json'))
+src+=[Path('web')/name for name in ['banner.jpg','anniversary.svg','launch.svg','pages.css']]
+src+=[Path('.github/workflows/pages.yml')]
 pack(Path('output/Режиссёрская-исходники.zip'),src)
 

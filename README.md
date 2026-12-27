@@ -1,10 +1,16 @@
 # Проявление. 50 лет Горгиппии
 
-**Анапа · 1977–2027** &nbsp; / &nbsp; [Промпт для нового чата](NEW-CHAT.txt) · [Продолжить разработку](START-HERE.md) · [Скачать выпуск](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27) · [Восстановить материалы](docs/proyavlenie/release/README.md)
+<a href="https://wolfiejustfine.github.io/gorgippia-proyavlenie/"><img src="web/banner.jpg" width="100%" alt="Проявление. 50 лет Горгиппии. Анапа, 1977–2027. Пять коробок и юбилейное письмо на столе археолога"></a>
+
+<p align="center">
+  <a href="https://wolfiejustfine.github.io/gorgippia-proyavlenie/"><img src="web/launch.svg" width="280" height="58" alt="Запустить проект"></a>
+</p>
+
+<p align="center"><a href="https://wolfiejustfine.github.io/gorgippia-proyavlenie/#cabinet">Сразу в кабинет</a> · <a href="https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/download/director-2026-12-27/gorgippia-720p.mp4">Скачать фильм</a> · <a href="https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/download/director-2026-12-27/museum-kit.zip">Версия без интернета</a></p>
 
 За столом археолога стоят пять коробок. В первой нужно разглядеть античную улицу на мокром отпечатке. К пятому развороту юбилейного альбома возникает вопрос, кто из людей, сохранивших Горгиппию, так и остался за кадром.
 
-![Пять десятилетий на корешках коробок. Начало шестиминутного показа](output/director/views/lamp.jpg)
+На [стартовом экране](https://wolfiejustfine.github.io/gorgippia-proyavlenie/) выберите **«Начать показ»** для шестиминутной истории с озвучкой или **«В кабинет»** для самостоятельного исследования. Для трёхмерной сцены нужен браузер с WebGL 2.
 
 ## Шесть минут, чтобы увидеть музей
 
@@ -21,7 +27,7 @@
 
 ## За столом археолога
 
-В скачанном проекте откройте `output/director/Проявление.html` в Chrome или Edge с WebGL 2. Интернет для показа не требуется. На странице GitHub виден код HTML. Для запуска скачайте файл на компьютер.
+Для показа без интернета откройте локальный файл `output/director/Проявление.html` в Chrome или Edge с WebGL 2. Онлайн-версия и локальный файл сохраняют прогресс отдельно.
 
 - **Автопоказ** идёт от письма до пустого места для общего снимка. Пробел ставит показ на паузу, стрелки переключают главы, R повторяет текущий план, M управляет звуком, F открывает полный экран. CC переключает субтитры.
 - **С ведущим** позволяет остановиться у находки. Нажмите «Передать зрителю», затем «Продолжить показ». Пробная работа с предметами сохраняет личный альбом посетителя без изменений.
@@ -40,6 +46,10 @@
 [Замысел пяти расследований](docs/proyavlenie/five-investigations.md) · [Режиссура](docs/proyavlenie/director.md) · [Экспорт MP4](docs/proyavlenie/video.md) · [История выпусков](HISTORY.md) · [Архив](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/archive-2026-12-27)
 
 ## Для разработчика
+
+[Промпт для нового чата](NEW-CHAT.txt) · [Продолжить разработку](START-HERE.md) · [Скачать выпуск](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27) · [Восстановить материалы](docs/proyavlenie/release/README.md)
+
+Сайт собирается и публикуется через [GitHub Actions](https://github.com/wolfiejustfine/gorgippia-proyavlenie/actions/workflows/pages.yml) при изменениях в исходниках и оформлении в ветке `main`. Для сборки сайта и локальной проверки используйте `npm run build:pages` и `npm run qa:pages`.
 
 ```sh
 git clone https://github.com/wolfiejustfine/gorgippia-proyavlenie.git
