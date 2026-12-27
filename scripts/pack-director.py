@@ -295,7 +295,7 @@ src+=[Path(name) for name in ['.gitignore','index.html','README.md','package.jso
 src+=[p for p in doc.glob('*.md') if not p.name.startswith('next-chat-')]
 src+=[reports/(k+'.json') for k in tests]
 # Carry handoff notes and the release tool's data with future source packages.
-src+=[Path(name) for name in ['AGENTS.md','START-HERE.md','NEW-CHAT.txt','HISTORY.md','.gitattributes']]
+src+=[Path(name) for name in ['AGENTS.md','START-HERE.md','NEW-CHAT.txt','NEW-CHAT-SHORT.txt','HISTORY.md','.gitattributes']]
 src+=[doc/'release'/name for name in ['README.md','manifest.json','history.json']]
 src+=sorted((doc/'qa-3d/video').glob('*.json'))
 src+=[Path('web')/name for name in ['banner.jpg','anniversary.svg','launch.svg','pages.css']]

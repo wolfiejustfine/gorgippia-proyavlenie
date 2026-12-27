@@ -47,7 +47,7 @@
 
 ## Для разработчика
 
-[Промпт для нового чата](NEW-CHAT.txt) · [Продолжить разработку](START-HERE.md) · [Скачать выпуск](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27) · [Восстановить материалы](docs/proyavlenie/release/README.md)
+[Короткий промпт для нового чата](NEW-CHAT-SHORT.txt) · [Полные инструкции](NEW-CHAT.txt) · [Продолжить разработку](START-HERE.md) · [Скачать выпуск](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27) · [Восстановить материалы](docs/proyavlenie/release/README.md)
 
 Сайт собирается и публикуется через [GitHub Actions](https://github.com/wolfiejustfine/gorgippia-proyavlenie/actions/workflows/pages.yml) при изменениях в исходниках и оформлении в ветке `main`. Для сборки сайта и локальной проверки используйте `npm run build:pages` и `npm run qa:pages`.
 
