@@ -1,6 +1,6 @@
 # Проявление. 50 лет Горгиппии
 
-**Анапа · 1977–2027** &nbsp; / &nbsp; [Продолжить разработку](START-HERE.md) · [Скачать выпуск](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27) · [Восстановить материалы](docs/proyavlenie/release/README.md)
+**Анапа · 1977–2027** &nbsp; / &nbsp; [Промпт для нового чата](NEW-CHAT.txt) · [Продолжить разработку](START-HERE.md) · [Скачать выпуск](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27) · [Восстановить материалы](docs/proyavlenie/release/README.md)
 
 За столом археолога стоят пять коробок. В первой нужно разглядеть античную улицу на мокром отпечатке. К пятому развороту юбилейного альбома возникает вопрос, кто из людей, сохранивших Горгиппию, так и остался за кадром.
 
@@ -17,7 +17,7 @@
 | Дать гостю поработать с предметами | [Комплект для встречи · ZIP · 43,6 МБ](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/download/director-2026-12-27/museum-kit.zip) | Распаковать и открыть **Проявление.html** |
 | Продолжить работу на другом компьютере | [Исходники на дату выпуска · ZIP](https://github.com/wolfiejustfine/gorgippia-proyavlenie/archive/refs/tags/director-2026-12-27.zip) | Распаковать и прочитать [START-HERE.md](START-HERE.md) |
 
-Для скачивания нужен доступ к закрытому репозиторию. Для просмотра достаточно самого MP4 или локального HTML. **Перед публичным показом** нужно согласовать с музеем подписи и использование фотографий из дел II и V.
+Репозиторий и оба релиза можно скачать без входа в GitHub. Для просмотра достаточно самого MP4 или локального HTML. **Перед публичным показом** нужно согласовать с музеем подписи и использование фотографий из дел II и V.
 
 ## За столом археолога
 
@@ -42,7 +42,7 @@
 ## Для разработчика
 
 ```sh
-gh repo clone wolfiejustfine/gorgippia-proyavlenie
+git clone https://github.com/wolfiejustfine/gorgippia-proyavlenie.git
 cd gorgippia-proyavlenie
 python -X utf8 scripts/release.py verify
 npm ci

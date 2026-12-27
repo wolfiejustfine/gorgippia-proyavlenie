@@ -1,6 +1,6 @@
 """Check or restore the 2026-12-27 release without replacing any local edits.
 
-Run "python -X utf8 scripts/release.py --help". Only downloads need GitHub CLI.
+Run "python -X utf8 scripts/release.py --help". Public downloads work without GitHub CLI.
 """
 import argparse
 import hashlib
@@ -13,6 +13,8 @@ import zlib
 from contextlib import ExitStack
 from fnmatch import fnmatchcase
 from pathlib import Path
+from urllib.error import HTTPError
+from urllib.request import urlopen
 from zipfile import BadZipFile, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,12 +102,19 @@ def fetch(options, index, tag, name, info):
     path = cache / name
     if not path.exists():
         require(not options.offline, f'Нужен файл {path}')
-        require(shutil.which('gh'), 'Нужен gh с доступом к репозиторию или файлы в --cache')
         cache.mkdir(parents=True, exist_ok=True)
         print(f'Получаю {name} из {tag}', flush=True)
         with tempfile.TemporaryDirectory(dir=cache) as tmp:
-            subprocess.run(['gh', 'release', 'download', tag, '--repo', index['repo'],
-                            '--pattern', name, '--dir', tmp], check=True)
+            url = f"https://github.com/{index['repo']}/releases/download/{tag}/{name}"
+            try:
+                with urlopen(url, timeout=90) as response, (Path(tmp) / name).open('xb') as dest:
+                    shutil.copyfileobj(response, dest, length=1024**2)
+            except HTTPError as error:
+                # A private copy of the project can still use the authenticated CLI.
+                if error.code not in (401, 403, 404) or not shutil.which('gh'):
+                    raise
+                subprocess.run(['gh', 'release', 'download', tag, '--repo', index['repo'],
+                                '--pattern', name, '--dir', tmp], check=True)
             verify(Path(tmp) / name, info)
             # Do not let a concurrent download replace an existing file.
             with (Path(tmp) / name).open('rb') as src, path.open('xb') as dest:
