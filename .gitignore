@@ -19,4 +19,6 @@ Thumbs.db
 !/output/pdf/
 !/output/play/
 /output/director/*.mp4
+/.release-cache/
+/voice-session/
 

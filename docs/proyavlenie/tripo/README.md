@@ -23,12 +23,12 @@
 
 ## Повторная подготовка из исходных GLB
 
-Один раз установить зависимости командой `npm ci`. Из корня проекта в PowerShell выполнить следующие команды с Blender 5.1. Они не обращаются к Tripo и не требуют входа в аккаунт.
+Для сборки игры хватит готовых моделей в `src/assets/models`. Для новой обработки скачайте [исходные GLB](../release/README.md) командой `python -X utf8 scripts/release.py restore models`. Установите зависимости командой `npm ci`. Из корня проекта в PowerShell выполните следующие команды с Blender 5.3.1. Они не обращаются к Tripo и не требуют входа в аккаунт.
 
 ```powershell
 foreach ($id in 'key','loupe') {
   node scripts/mesh.mjs $id
-  & 'C:/Program Files/Blender Foundation/Blender 5.1/blender.exe' --background --factory-startup --python-exit-code 1 --python scripts/finish.py -- $id
+  & 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe' --background --factory-startup --python-exit-code 1 --python scripts/finish.py -- $id
 }
 npm run build
 ```

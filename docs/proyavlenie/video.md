@@ -2,7 +2,9 @@
 
 ## Фильм для директора музея
 
-[Фильм в Full HD](../../output/director/Проявление-Горгиппия-1080p.mp4) · [Копия для отправки](../../output/director/Проявление-Горгиппия-720p.mp4) · [Интерактивная версия](../../output/director/Проявление.html)
+[Фильм в Full HD](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/download/director-2026-12-27/gorgippia-1080p.mp4) · [Копия для отправки](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/download/director-2026-12-27/gorgippia-720p.mp4) · [Интерактивная версия](../../output/director/Проявление.html)
+
+Обе копии находятся во вложениях закрытого [релиза](https://github.com/wolfiejustfine/gorgippia-proyavlenie/releases/tag/director-2026-12-27). Команда `python -X utf8 scripts/release.py restore films` вернёт их в `output/director/` c исходными русскими названиями. [Как скачать без командной строки](release/README.md).
 
 Для просмотра достаточно одного файла MP4. Продолжительность каждой версии 06:00, частота 30 кадров в секунду, формат 16:9. Субтитры видны и при отключённом звуке. В полной копии есть метки семи глав для проигрывателей с поддержкой навигации по главам.
 

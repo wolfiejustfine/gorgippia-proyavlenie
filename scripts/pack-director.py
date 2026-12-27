@@ -294,5 +294,9 @@ src+=[p for p in Path('scripts').glob('*') if p.is_file() and p.suffix in ('.mjs
 src+=[Path(name) for name in ['.gitignore','index.html','README.md','package.json','package-lock.json','tsconfig.json','vite.config.mjs']]
 src+=[p for p in doc.glob('*.md') if not p.name.startswith('next-chat-')]
 src+=[reports/(k+'.json') for k in tests]
+# Carry handoff notes and the release tool's data with future source packages.
+src+=[Path(name) for name in ['AGENTS.md','START-HERE.md','HISTORY.md','.gitattributes']]
+src+=[doc/'release'/name for name in ['README.md','manifest.json','history.json']]
+src+=sorted((doc/'qa-3d/video').glob('*.json'))
 pack(Path('output/Режиссёрская-исходники.zip'),src)
 

@@ -11,6 +11,9 @@ const quiet=async name=>{
   check(!queued&&peak===0,name)
 }
 const sample=async name=>{
+  // A seek fades the old source for 12 ms. Let that and the analyser's previous
+  // 4096 samples clear before testing the number of active voices and the offset.
+  await wait(140)
   await p.waitForFunction(()=>window.readVoice().peak>.008,null,{timeout:5000,polling:50})
   const info=await view()
   result.samples.push(info)

@@ -1,0 +1,404 @@
+{
+  "repo": "wolfiejustfine/gorgippia-proyavlenie",
+  "release": "director-2026-12-27",
+  "history": "archive-2026-12-27",
+  "assets": {
+    "gorgippia-720p.mp4": {
+      "bytes": 22377838,
+      "sha256": "18030a196d78aca37a233a1d8cc8fde411d0599607418a6638ab982b52b37a2f",
+      "path": "output/director/Проявление-Горгиппия-720p.mp4"
+    },
+    "gorgippia-1080p.mp4": {
+      "bytes": 267008607,
+      "sha256": "74ce99159b04862f17cdd1db9719052f2ef4c1106518b22eb7b811f25d23141e",
+      "path": "output/director/Проявление-Горгиппия-1080p.mp4"
+    },
+    "museum-kit.zip": {
+      "bytes": 43618567,
+      "sha256": "f4634d8d028b92ec3754b3081d1be0f1791b112f9545418b63956e71d28358a4",
+      "path": "output/Проявление-Шесть-минут.zip"
+    },
+    "original-models.zip": {
+      "bytes": 92509717,
+      "sha256": "faec2cf8eece3587b06aa7774c1f004a6e93c3a7be2ea0561fbe5dece49f1534",
+      "members": {
+        "docs/proyavlenie/tripo/raw/key.glb": {
+          "bytes": 113948344,
+          "sha256": "04bddc2a98d25a95426418b0b7f05c2c328f487139962ecd19a65a03f1f16dd8"
+        },
+        "docs/proyavlenie/tripo/raw/loupe.glb": {
+          "bytes": 119986164,
+          "sha256": "e78f22c60bd2eb039123d4c358ca259f80cc138da671dd19c2940533967d92d0"
+        }
+      }
+    },
+    "voice-session.zip": {
+      "bytes": 4596955,
+      "sha256": "9facaec22c47aa7a5be9c994c312f781090b9fc7bb0f3c4f49335eb10dc08905",
+      "members": {
+        "voice-session/1-A.json": {
+          "bytes": 12976,
+          "sha256": "2ff28de785f0d91155275e67634c16e8c93feff0317310ae73bf249cbcb2c8d2"
+        },
+        "voice-session/1-A.mp3": {
+          "bytes": 806693,
+          "sha256": "e74694616073b2e6258ef9aa51570b7e1b5fc7d85213f470aa056934967e3d6c"
+        },
+        "voice-session/1-B.json": {
+          "bytes": 12991,
+          "sha256": "e4dcff0aec94320ed32cadac28e9658ae75f74ad8d6b8181c888c3aa6c4233a1"
+        },
+        "voice-session/1-B.mp3": {
+          "bytes": 792483,
+          "sha256": "b9f7c22482fbf3a294962e549d826d1da10ffd6e478e63ef4fd652f54b9c422e"
+        },
+        "voice-session/2-A.json": {
+          "bytes": 8651,
+          "sha256": "8c79a76dedefaba6171eb6f5ebef02b19e8863de91e32e55848223c24601f8d6"
+        },
+        "voice-session/2-A.mp3": {
+          "bytes": 536692,
+          "sha256": "bfd5385da03ccabb1f264bbaede329f4917c7b20a6f0e6e6437fdea3ec05ffd3"
+        },
+        "voice-session/3-A.json": {
+          "bytes": 7929,
+          "sha256": "621984b455561f5caae1c81a087cdd4a472771d98486a8e0908c6abb62b0e3fe"
+        },
+        "voice-session/3-A.mp3": {
+          "bytes": 466057,
+          "sha256": "6905f56979e90338d162f24d0d94451f80f8d84f84f2cd84194aae4a86582668"
+        },
+        "voice-session/4-A.json": {
+          "bytes": 13448,
+          "sha256": "1ee36315202b0680f6c2489e75ed2b28820ef5f963837e21cfc40dab268ca56d"
+        },
+        "voice-session/4-A.mp3": {
+          "bytes": 777436,
+          "sha256": "99bc14959e1c589b0c0bdbd628e0502681a1207d86ef4497307c5ea00e7a3bea"
+        },
+        "voice-session/5-A.json": {
+          "bytes": 8761,
+          "sha256": "8f7e49f3d0a7da3400ea8419a7fe0268d5a57a551e716f1e104377b76e848a53"
+        },
+        "voice-session/5-A.mp3": {
+          "bytes": 532930,
+          "sha256": "534d97840b644f9b96dfe987d14c064806408184e2a1a1cbb16425358ed47ccb"
+        },
+        "voice-session/6-A.json": {
+          "bytes": 12978,
+          "sha256": "bf7619c03970d2508f6d10c0283f6d380faf2e06655421cd09a1fa869261105d"
+        },
+        "voice-session/6-A.mp3": {
+          "bytes": 756956,
+          "sha256": "3baa78dd49a5d12a80592157249b791ea98ace7bcce62acd91c485b4894109bd"
+        },
+        "voice-session/cuts.json": {
+          "bytes": 2863,
+          "sha256": "31a74e7555df047ae94ebaf71ed83482d7cdfd1a81c01f3c1dc37a520313e35c"
+        },
+        "voice-session/cuts.py": {
+          "bytes": 2609,
+          "sha256": "ff2e0883ad32b1bd48927d39ed0a3b6bda5d9fb7555d6076bbbb79c228e5ec4f"
+        },
+        "voice-session/edit.json": {
+          "bytes": 8644,
+          "sha256": "e3a1fa26f4597723bf1fa42e33feaeda268c2e46513c650522ae394a25146111"
+        },
+        "voice-session/mix.py": {
+          "bytes": 2513,
+          "sha256": "453d99beec6da410100d1dc97689c38b4298ca915cb19f27810f2c042857f2fe"
+        },
+        "voice-session/plan.json": {
+          "bytes": 13429,
+          "sha256": "f9807b665d6d6f9aafb30798f1c5aa5974d618d096226801acc7691b8a62a02b"
+        },
+        "voice-session/README.md": {
+          "bytes": 2314,
+          "sha256": "8c8fd64930e6acc98958137ae84e357d4814a4223cc28bd76e679ed8f6631c17"
+        }
+      }
+    }
+  },
+  "output": {
+    "output/director/views/album.jpg": {
+      "bytes": 266891,
+      "sha256": "aae19e1872b0f503e6574ff0d875440835c6d82691c5384ab75609d228fec915"
+    },
+    "output/director/views/article.jpg": {
+      "bytes": 300732,
+      "sha256": "03622d7582087c1fb8102500bbc3b9a720f90ceec4a4a7ceb19fcd196934afbe"
+    },
+    "output/director/views/bands.jpg": {
+      "bytes": 279159,
+      "sha256": "ad28c78342b18607d7b2e06bfa3bf1c15574b18199fab229b5fcb8b7423e636f"
+    },
+    "output/director/views/bath.jpg": {
+      "bytes": 197210,
+      "sha256": "41200535708ca1e1ab0ab06bfbc990be686244a239d26aa007fea16f34a4a1e9"
+    },
+    "output/director/views/book.jpg": {
+      "bytes": 311001,
+      "sha256": "53b3b45ca8919c2f231525f917eb273023dd920292bad1dfb59a56aedaf5dc23"
+    },
+    "output/director/views/box1.jpg": {
+      "bytes": 260388,
+      "sha256": "593ad439dca0c9890daaca7f5fb5acfcb3858873403d11326b31aec1baeeddf8"
+    },
+    "output/director/views/cabinet.jpg": {
+      "bytes": 280270,
+      "sha256": "d138926f13bdfed1d7a4e852d2ac90184195b3aa589323cff611e5c3c3a40f89"
+    },
+    "output/director/views/catalog.jpg": {
+      "bytes": 286417,
+      "sha256": "71d5d07998d2dabc7bce44a0b1ce230404707951345493f6f52942e0e56c5235"
+    },
+    "output/director/views/court.jpg": {
+      "bytes": 408861,
+      "sha256": "0a4547d8a4d22a6f3f36b1ec8651071cf97050e9ec912362fc29a2e2a2ec7c6b"
+    },
+    "output/director/views/dedication.jpg": {
+      "bytes": 222933,
+      "sha256": "8dfe9b8ad19cb4811511d9bb6806c44cc0c94e4db0957b30f540ef77d49dc1b1"
+    },
+    "output/director/views/fabric.jpg": {
+      "bytes": 281089,
+      "sha256": "6d3b7d9421ed256a5a4ca2520173169e19456043038b363897e6265186d47289"
+    },
+    "output/director/views/flap.jpg": {
+      "bytes": 261207,
+      "sha256": "462d3d6efb57770b9c7a05a65e7bc9e74bc742310fe6dfe48243e38aaf7a8ab5"
+    },
+    "output/director/views/four.jpg": {
+      "bytes": 249840,
+      "sha256": "4b7182914fd266e95b176a8a9a2012a406c9f0121fe971d9c64d4b5587267e96"
+    },
+    "output/director/views/goddess.jpg": {
+      "bytes": 322956,
+      "sha256": "73912e221f741961dd61ac9833782d2255b9e38063c0aee65743eca9a1758738"
+    },
+    "output/director/views/guest.jpg": {
+      "bytes": 197868,
+      "sha256": "1c446d8e3243f197c44a72ba365d8dcf6a3f0b5f431b364156dcb45b4f3293c1"
+    },
+    "output/director/views/hall.jpg": {
+      "bytes": 263135,
+      "sha256": "b0bfee5dae51b6ccbb03bb2eaaed8d3e410791e4992aed29c718e9940fb0d871"
+    },
+    "output/director/views/hands.jpg": {
+      "bytes": 287121,
+      "sha256": "35f4895c4d525b132257e9a76144f0c1b43850d0fea03777057b2cf0686e0158"
+    },
+    "output/director/views/hotel.jpg": {
+      "bytes": 267330,
+      "sha256": "3cbd94e300ac66ff4917602babe8d387c834f2196c17913756b6b686126de595"
+    },
+    "output/director/views/invitation.jpg": {
+      "bytes": 329201,
+      "sha256": "59355ba1a4943c8681d22449b8fe1f78ceb566551e043342312a836c14b55047"
+    },
+    "output/director/views/labour.jpg": {
+      "bytes": 306705,
+      "sha256": "f6283522cd1d5ac5b1b0a1efe6960011ad6ea40d9de51c6a0c0166ed7b4caa6e"
+    },
+    "output/director/views/lamp.jpg": {
+      "bytes": 345691,
+      "sha256": "91848e1c8a793eac4067f4fc6c29b6d6fc0225af38cd8c817d563a6e6000c579"
+    },
+    "output/director/views/leaf.jpg": {
+      "bytes": 274236,
+      "sha256": "e256e6a6792e5a7111b0b14cf67ac7d9577255b03470f26c5acef1f0cc39897d"
+    },
+    "output/director/views/mats.jpg": {
+      "bytes": 285171,
+      "sha256": "45bcb10d3c7b1a1f2d2cf5cdb58f6224436ec130b564baa254bac698360793a5"
+    },
+    "output/director/views/menu.jpg": {
+      "bytes": 265848,
+      "sha256": "8581e761a1c406972a11698594784cc2d3a1f98d12f04dfdc018692b91ea25f9"
+    },
+    "output/director/views/morning.jpg": {
+      "bytes": 248664,
+      "sha256": "344d1337737452c14332f05d4f91a74e8aadae7895de27cbadf988f24c669acd"
+    },
+    "output/director/views/names1.jpg": {
+      "bytes": 243397,
+      "sha256": "f59f5daa91aaafcdecb6309834b12af025caee0d491aae50675fc42caf87f1ca"
+    },
+    "output/director/views/names2.jpg": {
+      "bytes": 236639,
+      "sha256": "d07d24c48691ab6031f906ada60938307a935b7166ceb748acc5efda85e1f70d"
+    },
+    "output/director/views/names3.jpg": {
+      "bytes": 234193,
+      "sha256": "cab449698608f01845fffd1b2a69ad25b9a4c6b7abea47c142e860f7af893b2f"
+    },
+    "output/director/views/names4.jpg": {
+      "bytes": 229911,
+      "sha256": "357086ede875eb7d9950c11ae942bee7456706c70aba2d19bd83edfdddf70629"
+    },
+    "output/director/views/names5.jpg": {
+      "bytes": 229395,
+      "sha256": "b10110b89669ec161a048112702820c57c2161871754a5b24304462cb4e81e69"
+    },
+    "output/director/views/one.jpg": {
+      "bytes": 270678,
+      "sha256": "e2716d8b663b6db63dbc6b6a1a062b204c9168695722d9dc2a1cb1051380ab0a"
+    },
+    "output/director/views/pair.jpg": {
+      "bytes": 293182,
+      "sha256": "de57e88a49744a6c434f2ae32d344f361c3fd1e342c9c07afb3732ec513628ba"
+    },
+    "output/director/views/pencil.jpg": {
+      "bytes": 311256,
+      "sha256": "8e2ef6be4be0d7e25d41753e8f0091d550dde00af290cdf46debc02bf02e7de8"
+    },
+    "output/director/views/pendant.jpg": {
+      "bytes": 233916,
+      "sha256": "a6d28f6e33b79a3bc699f29d08a1fe7f4781ba99f3a6480246bd963be70e3392"
+    },
+    "output/director/views/phone-album.jpg": {
+      "bytes": 75830,
+      "sha256": "0601c368ed7021e0d45ab2a2a062d138549891c2821fb4853e1f4ad08b581a0b"
+    },
+    "output/director/views/phone-mail.jpg": {
+      "bytes": 82062,
+      "sha256": "e88eafc5961edff70f86527e980f0da77f5b46deba242c5c299d6854af89a297"
+    },
+    "output/director/views/phone.jpg": {
+      "bytes": 64499,
+      "sha256": "4bc85ff3eafcc6ee08510affc947b0efbfa58cf7f4e2efe81de082793d384e53"
+    },
+    "output/director/views/plan.jpg": {
+      "bytes": 284592,
+      "sha256": "5670bfe3e7198a2e27c4a6884dd974f04668f34b7f483304af980a0d2ec6668a"
+    },
+    "output/director/views/portrait.jpg": {
+      "bytes": 244572,
+      "sha256": "bda289b56864a11f2967dbaf7e80bef8f4cc081e8dc59e621869b043121f58bf"
+    },
+    "output/director/views/print.jpg": {
+      "bytes": 398698,
+      "sha256": "e4e9a0854b3b4e470dea6047e7b638c1d6524098339fac72da9df32244b3f8d8"
+    },
+    "output/director/views/reading.jpg": {
+      "bytes": 243157,
+      "sha256": "3c1b6d30d72197f74b1c5d8a190593dc4ae2aa7bfa06280a5fdcebb09a324089"
+    },
+    "output/director/views/rehearsal.jpg": {
+      "bytes": 259962,
+      "sha256": "17628fe0b84a565c464ddeb31d9173fde87da8e7f9f3f826a794ca002bdc2885"
+    },
+    "output/director/views/relief.jpg": {
+      "bytes": 264174,
+      "sha256": "453c1ce162bc21476625475e9134faa928ef1658f6244cb2e9fa8dee3a2fb155"
+    },
+    "output/director/views/ribbon.jpg": {
+      "bytes": 332538,
+      "sha256": "8a67d18975f119a183e663fabd5abf02f88541f9a900afae7956f10c6c546a1d"
+    },
+    "output/director/views/ruler.jpg": {
+      "bytes": 298744,
+      "sha256": "33b84c88ca2383fe0dc001b1290da363da1e856f02eaefc666faf59f8808f5c5"
+    },
+    "output/director/views/silence.jpg": {
+      "bytes": 294179,
+      "sha256": "fffd1078b5425f191b350c7c2201d10a30d1641511a7e5048c7ddf9f8cdba6c3"
+    },
+    "output/director/views/spines.jpg": {
+      "bytes": 335317,
+      "sha256": "21e245a8f6a7ca7ffe075301b6796a59a32b403d4a0de5d9186705a3a0c99273"
+    },
+    "output/director/views/street.jpg": {
+      "bytes": 395749,
+      "sha256": "3b440dff22040bf3f98cb48aa1cbce323e683bb5cf34341098a5c9fd6a837268"
+    },
+    "output/director/views/three.jpg": {
+      "bytes": 276464,
+      "sha256": "0c41b9fb9e6a9e9da3cbc6a7845f97aaff6c246519739653b19e3a29f8e6e3b3"
+    },
+    "output/director/views/timer.jpg": {
+      "bytes": 399225,
+      "sha256": "ef7478cfb7cb8a05ad042c8fb79e5e3213f88ca3e2202c757243a754f6e1562e"
+    },
+    "output/director/views/turn.jpg": {
+      "bytes": 274749,
+      "sha256": "3074342c564cae86373f9af3ce85d96f7e71e45af75acbb671110d0327587ae0"
+    },
+    "output/director/views/two.jpg": {
+      "bytes": 248090,
+      "sha256": "1ee1262bab4c413ff9daef0961598d2a06a003eb64bb1d74968a66db62c32b7d"
+    },
+    "output/director/views/walk.jpg": {
+      "bytes": 243102,
+      "sha256": "cc0042da9f31a5ff8e3aa336e937678c9686cdbabb8c60a7e76524f1250bacca"
+    },
+    "output/director/views/yard.jpg": {
+      "bytes": 351551,
+      "sha256": "e776402a739c40605f02c55d4d121d9b2d556eed42e0845e1b74420e4c6f9e07"
+    },
+    "output/director/views/zone.jpg": {
+      "bytes": 327575,
+      "sha256": "d876e3b1466b6ba227c19d0b7f4b122509a615ca66327d1b27824b74b12c9fab"
+    },
+    "output/director/Ведущему.html": {
+      "bytes": 379146,
+      "sha256": "96093670ea54bcc4b7e4e968fdd0c590edffd1fe91ac42be34a05562eba5c2b9"
+    },
+    "output/director/Галерея.html": {
+      "bytes": 396969,
+      "sha256": "88baa65580a73ae4d6b9f55db691e9fa39d38371ab01936340d6cc1d5acdd741"
+    },
+    "output/director/Голос-06-00.mp3": {
+      "bytes": 7201721,
+      "sha256": "dfe09d39cab7b8342c7ccc6ae9e27390c8099a7567e31943632d725723010049"
+    },
+    "output/director/Григорий.mp3": {
+      "bytes": 5097813,
+      "sha256": "073b9db133e2e9f0eab3627e5d688e57b03c6b5674431461f563e7b18e7adf0f"
+    },
+    "output/director/Дикторский текст.html": {
+      "bytes": 395690,
+      "sha256": "8758c84eb6e8fb95b2e5196f3d06852b2ff4226480c2bdeb2db4291f1b44fd9d"
+    },
+    "output/director/Маршрут.html": {
+      "bytes": 2338,
+      "sha256": "e8e94753e5dff7e2e644afe38f98ac557982ace7ca56d7e1b963bdab66e7d00a"
+    },
+    "output/director/Памятка.pdf": {
+      "bytes": 191807,
+      "sha256": "c2984227f405bf178c610dee20a8962b55f6a16ecd56512053bb94d855429d3f"
+    },
+    "output/director/Проявление.html": {
+      "bytes": 26053042,
+      "sha256": "92f4674f51a17d26000454c5af9d64a4d082b2fb76e6e9d10123bef880e3132c"
+    },
+    "output/director/Реплики.srt": {
+      "bytes": 7635,
+      "sha256": "ab91ade8a521875a43d7f4be684c56ccf8cf704596dd5a5d56eaa951931974d9"
+    },
+    "output/director/Сценарий.html": {
+      "bytes": 425672,
+      "sha256": "804ee0aabc7937676bd9a987dba03c7a2c52feea868cc44e6de176c929aaf148"
+    },
+    "output/doc/Проявление — пять расследований.docx": {
+      "bytes": 1705630,
+      "sha256": "f53f8003dc80aeef0c14b0e224a744f622f7ede740f6a52d54ab9e4a8243419f"
+    },
+    "output/pdf/anapa-museum-research.pdf": {
+      "bytes": 1985314,
+      "sha256": "a8f856b5d4b19c7b065ba2b18f60856ce4b24ef646d519f0da4fc6b71ca3f542"
+    },
+    "output/pdf/proyavlenie-gorgippia-50.pdf": {
+      "bytes": 7244166,
+      "sha256": "f3f68526e567a6847915dff087a206c4fdf9d08f7ddee4c986890fd87185561e"
+    },
+    "output/pdf/Проявление — пять расследований.pdf": {
+      "bytes": 683215,
+      "sha256": "5a49b86309e16ffec32f2664791fb8000e0911e2b8b51ec9adf83e6a24b61114"
+    },
+    "output/play/За кадром.html": {
+      "bytes": 1232320,
+      "sha256": "a9c22bff86d792badde2c7551447a9edf2b5e72cfc0bc4d2d2be27119bf05baf"
+    }
+  }
+}
